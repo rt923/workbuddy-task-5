@@ -1,0 +1,44 @@
+
+===== 2026-05-20-task-5 (C:/Users/1/WorkBuddy/2026-05-20-task-5) =====
+  可比文件数(排除.workbuddy/缓存/二进制/蒸馏输出/rlhf_data): 112
+  MEMORY.md: 存在 (4039 chars)
+  今日日记 2026-07-20.md: 存在
+  上次巡检日记 2026-07-17.md: 存在
+  mtime 在 2026-07-17 16:55 之后的文件数: 10
+    - 巡检基础设施: 4
+        [infra] inspection_report_2026-07-17.md
+        [infra] inspection_result_45.json
+        [infra] _patrol_45.js
+        [infra] _patrol_46.js
+    - 疑似内容新增: 6
+        [CONTENT?] agently_cli_分步重构方案.md
+        [CONTENT?] ArchQ与B3v2边界与实证评估对接路径.md
+        [CONTENT?] convert_arch_future.py
+        [CONTENT?] qa_arch_future.py
+        [CONTENT?] 架构即未来_OCR全文.md
+        [CONTENT?] 架构即未来_OCR质量抽查_50%.md
+
+===== active_meta_cognition (C:/Users/1/WorkBuddy/active_meta_cognition) =====
+  可比文件数(排除.workbuddy/缓存/二进制/蒸馏输出/rlhf_data): 205
+  MEMORY.md: 存在 (7388 chars)
+  今日日记 2026-07-20.md: 缺失
+  上次巡检日记 2026-07-17.md: 存在
+  mtime 在 2026-07-17 16:55 之后的文件数: 4
+    - 巡检基础设施: 4
+        [infra] _patrol_20260717.md
+        [infra] _patrol_45.js
+        [infra] _patrol_46.js
+        [infra] _patrol_46_scan.json
+    - 疑似内容新增: 0
+
+===== fw 8ii (C:/Users/1/Desktop/fw 8ii) =====
+  可比文件数(排除.workbuddy/缓存/二进制/蒸馏输出/rlhf_data): 157
+  MEMORY.md: 存在 (7981 chars)
+  今日日记 2026-07-20.md: 缺失
+  上次巡检日记 2026-07-17.md: 存在
+  mtime 在 2026-07-17 16:55 之后的文件数: 3
+    - 巡检基础设施: 3
+        [infra] _patrol_45.js
+        [infra] _patrol_45_summary.json
+        [infra] _patrol_46_scan.js
+    - 疑似内容新增: 0

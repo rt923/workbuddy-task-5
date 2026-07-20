@@ -1,0 +1,158 @@
+{
+  "patrol_id": 38,
+  "date": "2026-07-13",
+  "note": "MEMORY.md 此前停在 #37(07-09)，本次为断档4天后首个持久化巡检；运行期遭并发 fork 写入污染(#39垃圾节)，已全部清理并统一 #38",
+  "projects": {
+    "task-5": {
+      "total": 83,
+      "prev": 80,
+      "delta": 3,
+      "newFiles": [
+        {
+          "rel": "inspection_report_2026-07-09.md",
+          "sizeKB": 1.6,
+          "mtime": "2026-07-09T09:12:02.628Z",
+          "kind": "infra"
+        },
+        {
+          "rel": "inspection_report_2026-07-13.md",
+          "sizeKB": 1.5,
+          "mtime": "2026-07-13T00:58:47.535Z",
+          "kind": "infra"
+        },
+        {
+          "rel": "inspection_result_37.json",
+          "sizeKB": 0.4,
+          "mtime": "2026-07-09T09:12:02.629Z",
+          "kind": "infra"
+        },
+        {
+          "rel": "inspection_result_38.json",
+          "sizeKB": 3.1,
+          "mtime": "2026-07-13T00:58:47.536Z",
+          "kind": "infra"
+        },
+        {
+          "rel": "_patrol_38.js",
+          "sizeKB": 10.2,
+          "mtime": "2026-07-13T00:58:37.899Z",
+          "kind": "infra"
+        },
+        {
+          "rel": "_patrol_conv_2026-07-10.js",
+          "sizeKB": 3.4,
+          "mtime": "2026-07-10T01:23:22.008Z",
+          "kind": "infra"
+        }
+      ],
+      "staleCount": 10,
+      "stale": [
+        "2026-05-31.md",
+        "2026-06-02.md",
+        "2026-06-03.md",
+        "2026-06-04.md",
+        "2026-06-05.md",
+        "2026-06-07.md",
+        "2026-06-09.md",
+        "2026-06-10.md",
+        "2026-06-11.md",
+        "2026-06-12.md"
+      ],
+      "patrolScriptCount": 17,
+      "anomalies": [
+        "Users\\1\\WorkBuddy\\2026-05-20-task-5\\conversations\\2026-05-20.md"
+      ]
+    },
+    "amc": {
+      "total": 184,
+      "prev": 181,
+      "delta": 3,
+      "newFiles": [
+        {
+          "rel": "_patrol_20260713.md",
+          "sizeKB": 4.2,
+          "mtime": "2026-07-13T01:01:04.205Z",
+          "kind": "infra"
+        },
+        {
+          "rel": "_patrol_38.js",
+          "sizeKB": 10.2,
+          "mtime": "2026-07-13T00:58:37.899Z",
+          "kind": "infra"
+        },
+        {
+          "rel": "_patrol_39.js",
+          "sizeKB": 3.7,
+          "mtime": "2026-07-13T00:55:12.217Z",
+          "kind": "infra"
+        },
+        {
+          "rel": "_patrol_39_scan.json",
+          "sizeKB": 21.9,
+          "mtime": "2026-07-13T00:55:17.790Z",
+          "kind": "infra"
+        }
+      ],
+      "staleCount": 9,
+      "stale": [
+        "2026-05-31.md",
+        "2026-06-02.md",
+        "2026-06-03.md",
+        "2026-06-04.md",
+        "2026-06-05.md",
+        "2026-06-09.md",
+        "2026-06-10.md",
+        "2026-06-11.md",
+        "2026-06-12.md"
+      ],
+      "patrolScriptCount": 17,
+      "anomalies": []
+    },
+    "fw8ii": {
+      "total": 145,
+      "prev": 142,
+      "delta": 3,
+      "newFiles": [
+        {
+          "rel": "design_023_multimodal_hot_migration.md",
+          "sizeKB": 16.8,
+          "mtime": "2026-07-10T02:41:21.318Z",
+          "kind": "substantive"
+        },
+        {
+          "rel": "_patrol_38.js",
+          "sizeKB": 10.2,
+          "mtime": "2026-07-13T00:58:37.899Z",
+          "kind": "infra"
+        },
+        {
+          "rel": "_patrol_39.js",
+          "sizeKB": 8.5,
+          "mtime": "2026-07-13T00:56:45.516Z",
+          "kind": "infra"
+        },
+        {
+          "rel": "_patrol_39_summary.json",
+          "sizeKB": 2.3,
+          "mtime": "2026-07-13T00:56:52.718Z",
+          "kind": "infra"
+        }
+      ],
+      "staleCount": 10,
+      "stale": [
+        "2026-05-31.md",
+        "2026-06-01.md",
+        "2026-06-02.md",
+        "2026-06-03.md",
+        "2026-06-04.md",
+        "2026-06-05.md",
+        "2026-06-09.md",
+        "2026-06-10.md",
+        "2026-06-11.md",
+        "2026-06-12.md"
+      ],
+      "patrolScriptCount": 38,
+      "anomalies": []
+    }
+  }
+}

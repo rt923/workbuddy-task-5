@@ -1,0 +1,163 @@
+{
+  "patrol_id": 39,
+  "date": "2026-07-13",
+  "timestamp": "2026-07-13T09:00:36.087Z",
+  "note": "口径与 #37/#38 一致；已清理并发 fork 将头置为 #40 的污染",
+  "projects": {
+    "task-5": {
+      "total": 85,
+      "prev": 83,
+      "delta": 2,
+      "newFiles": [
+        {
+          "rel": "_patrol_39.js",
+          "sizeKB": 10.6,
+          "mtime": "2026-07-13T08:59:37.425Z",
+          "infra": true
+        },
+        {
+          "rel": "inspection_report_2026-07-13.md",
+          "sizeKB": 1.9,
+          "mtime": "2026-07-13T08:59:46.812Z",
+          "infra": true
+        },
+        {
+          "rel": "inspection_result_39.json",
+          "sizeKB": 3.5,
+          "mtime": "2026-07-13T08:59:46.812Z",
+          "infra": true
+        }
+      ],
+      "substantive": [],
+      "staleDiaries": [
+        "2026-05-31.md",
+        "2026-06-02.md",
+        "2026-06-03.md",
+        "2026-06-04.md",
+        "2026-06-05.md",
+        "2026-06-07.md",
+        "2026-06-09.md",
+        "2026-06-10.md",
+        "2026-06-11.md",
+        "2026-06-12.md"
+      ],
+      "staleCount": 10,
+      "patrolScriptCount": 18,
+      "anomalies": [
+        "Users\\1\\WorkBuddy\\2026-05-20-task-5\\conversations\\2026-05-20.md"
+      ]
+    },
+    "amc": {
+      "total": 187,
+      "prev": 184,
+      "delta": 3,
+      "newFiles": [
+        {
+          "rel": "_patrol_40_scan.json",
+          "sizeKB": 4.1,
+          "mtime": "2026-07-13T08:59:53.310Z",
+          "infra": true
+        },
+        {
+          "rel": "_patrol_40.js",
+          "sizeKB": 4.8,
+          "mtime": "2026-07-13T08:59:40.886Z",
+          "infra": true
+        },
+        {
+          "rel": "apps\\core\\services\\memory_service.py",
+          "sizeKB": 14.3,
+          "mtime": "2026-07-13T07:29:18.488Z",
+          "infra": false
+        },
+        {
+          "rel": "components\\resource_allocator.py",
+          "sizeKB": 4,
+          "mtime": "2026-07-13T07:47:12.453Z",
+          "infra": false
+        },
+        {
+          "rel": "model_router_service.py",
+          "sizeKB": 10.2,
+          "mtime": "2026-07-13T07:50:46.582Z",
+          "infra": false
+        },
+        {
+          "rel": "test_phase3_components.py",
+          "sizeKB": 19.8,
+          "mtime": "2026-07-13T07:48:05.192Z",
+          "infra": false
+        },
+        {
+          "rel": "tests\\test_model_router_service.py",
+          "sizeKB": 10.5,
+          "mtime": "2026-07-13T07:51:46.140Z",
+          "infra": false
+        },
+        {
+          "rel": "tests\\test_service_container.py",
+          "sizeKB": 20.5,
+          "mtime": "2026-07-13T07:31:49.742Z",
+          "infra": false
+        }
+      ],
+      "substantive": [
+        "apps\\core\\services\\memory_service.py",
+        "components\\resource_allocator.py",
+        "model_router_service.py",
+        "test_phase3_components.py",
+        "tests\\test_model_router_service.py",
+        "tests\\test_service_container.py"
+      ],
+      "staleDiaries": [
+        "2026-05-31.md",
+        "2026-06-02.md",
+        "2026-06-03.md",
+        "2026-06-04.md",
+        "2026-06-05.md",
+        "2026-06-09.md",
+        "2026-06-10.md",
+        "2026-06-11.md",
+        "2026-06-12.md"
+      ],
+      "staleCount": 9,
+      "patrolScriptCount": 19,
+      "anomalies": []
+    },
+    "fw8ii": {
+      "total": 147,
+      "prev": 145,
+      "delta": 2,
+      "newFiles": [
+        {
+          "rel": "_patrol_40_summary.json",
+          "sizeKB": 2.6,
+          "mtime": "2026-07-13T08:56:53.696Z",
+          "infra": true
+        },
+        {
+          "rel": "_patrol_40.js",
+          "sizeKB": 6.1,
+          "mtime": "2026-07-13T08:56:41.693Z",
+          "infra": true
+        }
+      ],
+      "substantive": [],
+      "staleDiaries": [
+        "2026-05-31.md",
+        "2026-06-01.md",
+        "2026-06-02.md",
+        "2026-06-03.md",
+        "2026-06-04.md",
+        "2026-06-05.md",
+        "2026-06-09.md",
+        "2026-06-10.md",
+        "2026-06-11.md",
+        "2026-06-12.md"
+      ],
+      "staleCount": 10,
+      "patrolScriptCount": 40,
+      "anomalies": []
+    }
+  }
+}

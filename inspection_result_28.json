@@ -1,0 +1,92 @@
+[
+  {
+    "projName": "2026-05-20-task-5",
+    "wd": "C:/Users/1/WorkBuddy/2026-05-20-task-5",
+    "fileCount": 59,
+    "todayFiles": [
+      "_patrol_28.js"
+    ],
+    "yesterdayFiles": [
+      "inspection_report_2026-06-15.md",
+      "inspection_result_2026-06-15.json",
+      "_patrol_27.js",
+      "_patrol_update.js"
+    ],
+    "residuals": [
+      "subchunk_0_0.txt",
+      "subchunk_0_1.txt",
+      "Users/1/WorkBuddy/2026-05-20-task-5/conversations/2026-05-20.md"
+    ],
+    "patrolScripts": [
+      "_patrol_23.js",
+      "_patrol_26.js",
+      "_patrol_27.js",
+      "_patrol_28.js",
+      "_patrol_update.js"
+    ],
+    "oldDiaries": [],
+    "collabAge": 7,
+    "hasMemory": true,
+    "hasTodayDiary": false,
+    "hasYesterdayDiary": true,
+    "memSize": 2762
+  },
+  {
+    "projName": "active_meta_cognition",
+    "wd": "C:/Users/1/WorkBuddy/active_meta_cognition",
+    "fileCount": 169,
+    "todayFiles": [
+      "_patrol_walk.js"
+    ],
+    "yesterdayFiles": [
+      "_patrol_27.js"
+    ],
+    "residuals": [],
+    "patrolScripts": [
+      "_patrol_27.js",
+      "_patrol_walk.js"
+    ],
+    "oldDiaries": [],
+    "collabAge": null,
+    "hasMemory": true,
+    "hasTodayDiary": false,
+    "hasYesterdayDiary": true,
+    "memSize": 4495
+  },
+  {
+    "projName": "fw 8ii",
+    "wd": "C:/Users/1/Desktop/fw 8ii",
+    "fileCount": 156,
+    "todayFiles": [],
+    "yesterdayFiles": [
+      "_patrol_27.js",
+      "_patrol_27_summary.json",
+      "_patrol_27_update.js"
+    ],
+    "residuals": [],
+    "patrolScripts": [
+      "_patrol_13.js",
+      "_patrol_15.js",
+      "_patrol_17.js",
+      "_patrol_18.js",
+      "_patrol_18_write.js",
+      "_patrol_21.js",
+      "_patrol_21_summary.json",
+      "_patrol_24.js",
+      "_patrol_24_update.js",
+      "_patrol_27.js",
+      "_patrol_27_summary.json",
+      "_patrol_27_update.js",
+      "_patrol_analysis.js",
+      "_patrol_conv_check.js",
+      "_patrol_conv_check_v2.js",
+      "_patrol_task5.js"
+    ],
+    "oldDiaries": [],
+    "collabAge": null,
+    "hasMemory": true,
+    "hasTodayDiary": false,
+    "hasYesterdayDiary": true,
+    "memSize": 2406
+  }
+]

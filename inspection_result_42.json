@@ -1,0 +1,135 @@
+{
+  "todayLocal": "2026-07-14",
+  "lastPatrolUTC": 1783933800000,
+  "dirs": {
+    "task5": {
+      "label": "task-5",
+      "absPath": "C:/Users/1/WorkBuddy/2026-05-20-task-5",
+      "totalFiles": 87,
+      "dirCount": 8,
+      "skipped": 3,
+      "lastCount": 83,
+      "delta": 4,
+      "newFiles": [
+        {
+          "rel": "_patrol_42.js",
+          "sizeKB": 4.5,
+          "mtime": "2026-07-14T08:56:52.593Z"
+        },
+        {
+          "rel": "架构即未来_精读笔记_第13_19_28章.md",
+          "sizeKB": 24.6,
+          "mtime": "2026-07-14T08:20:10.788Z"
+        },
+        {
+          "rel": "overview.md",
+          "sizeKB": 1.7,
+          "mtime": "2026-07-14T08:01:48.914Z"
+        },
+        {
+          "rel": "架构即未来_研读与交叉解读.md",
+          "sizeKB": 9,
+          "mtime": "2026-07-14T07:59:53.212Z"
+        },
+        {
+          "rel": "inspection_report_2026-07-13.md",
+          "sizeKB": 3.4,
+          "mtime": "2026-07-13T09:10:06.607Z"
+        }
+      ],
+      "newFileCount": 5,
+      "diaryExists": true,
+      "diaryPath": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-07-14.md",
+      "memoryExists": true
+    },
+    "amc": {
+      "label": "active_meta_cognition",
+      "absPath": "C:/Users/1/WorkBuddy/active_meta_cognition",
+      "totalFiles": 197,
+      "dirCount": 30,
+      "skipped": 26,
+      "lastCount": 189,
+      "delta": 8,
+      "newFiles": [
+        {
+          "rel": ".pytest_cache\\v\\cache\\nodeids",
+          "sizeKB": 56.4,
+          "mtime": "2026-07-14T01:35:42.038Z"
+        },
+        {
+          "rel": ".pytest_cache\\v\\cache\\lastfailed",
+          "sizeKB": 1.4,
+          "mtime": "2026-07-14T01:13:14.276Z"
+        },
+        {
+          "rel": "conftest.py",
+          "sizeKB": 0.8,
+          "mtime": "2026-07-14T01:12:39.782Z"
+        },
+        {
+          "rel": "tests\\test_error_isolation.py",
+          "sizeKB": 20.6,
+          "mtime": "2026-07-13T11:52:26.185Z"
+        },
+        {
+          "rel": "tests\\test_autonomous_engine.py",
+          "sizeKB": 52.4,
+          "mtime": "2026-07-13T11:51:31.444Z"
+        },
+        {
+          "rel": "tests\\test_event_bus_phase2_3.py",
+          "sizeKB": 12.1,
+          "mtime": "2026-07-13T11:50:57.900Z"
+        },
+        {
+          "rel": "tests\\test_event_bus_phase1.py",
+          "sizeKB": 16,
+          "mtime": "2026-07-13T11:50:34.132Z"
+        },
+        {
+          "rel": "tests\\test_event_bus.py",
+          "sizeKB": 12.8,
+          "mtime": "2026-07-13T11:49:54.542Z"
+        },
+        {
+          "rel": "_patrol_41_report.md",
+          "sizeKB": 3.9,
+          "mtime": "2026-07-13T09:18:56.993Z"
+        },
+        {
+          "rel": "tests\\test_model_router_service.py",
+          "sizeKB": 11,
+          "mtime": "2026-07-13T09:11:28.629Z"
+        },
+        {
+          "rel": "_patrol_41_scan.json",
+          "sizeKB": 3.2,
+          "mtime": "2026-07-13T09:10:20.501Z"
+        },
+        {
+          "rel": "_patrol_41.js",
+          "sizeKB": 8.9,
+          "mtime": "2026-07-13T09:10:14.126Z"
+        }
+      ],
+      "newFileCount": 12,
+      "diaryExists": true,
+      "diaryPath": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-07-14.md",
+      "memoryExists": true
+    },
+    "fw8ii": {
+      "label": "fw 8ii",
+      "absPath": "C:/Users/1/Desktop/fw 8ii",
+      "totalFiles": 145,
+      "dirCount": 2,
+      "skipped": 8,
+      "lastCount": 135,
+      "delta": 10,
+      "newFiles": [],
+      "newFileCount": 0,
+      "diaryExists": false,
+      "diaryPath": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-07-14.md",
+      "memoryExists": true
+    }
+  }
+}

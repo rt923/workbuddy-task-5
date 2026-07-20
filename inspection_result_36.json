@@ -1,0 +1,61 @@
+{
+  "patrol_id": 36,
+  "date": "2026-07-08",
+  "timestamp": "2026-07-08T08:58:47.182Z",
+  "projects": {
+    "task-5": {
+      "totalFiles": 74,
+      "newFiles": [
+        "_patrol_36.js"
+      ],
+      "staleDiaries": [
+        "2026-05-31.md",
+        "2026-06-02.md",
+        "2026-06-03.md",
+        "2026-06-04.md",
+        "2026-06-05.md",
+        "2026-06-07.md"
+      ],
+      "patrolScriptCount": 14,
+      "collabStatus": "最后更新: unknown",
+      "pathAnomalies": [
+        "Users\\1\\WorkBuddy\\2026-05-20-task-5\\conversations\\2026-05-20.md"
+      ]
+    },
+    "amc": {
+      "totalFiles": 178,
+      "newFiles": [
+        "_patrol_automation_2026-07-08.js"
+      ],
+      "staleDiaries": [
+        "2026-05-31.md",
+        "2026-06-02.md",
+        "2026-06-03.md",
+        "2026-06-04.md",
+        "2026-06-05.md"
+      ],
+      "patrolScriptCount": 11,
+      "collabStatus": "最后更新: unknown",
+      "pathAnomalies": []
+    },
+    "fw8ii": {
+      "totalFiles": 140,
+      "newFiles": [
+        "_patrol_35_report.md",
+        "_patrol_35_summary.json",
+        "_patrol_36.js"
+      ],
+      "staleDiaries": [
+        "2026-05-31.md",
+        "2026-06-01.md",
+        "2026-06-02.md",
+        "2026-06-03.md",
+        "2026-06-04.md",
+        "2026-06-05.md"
+      ],
+      "patrolScriptCount": 34,
+      "collabStatus": "不存在或无法读取",
+      "pathAnomalies": []
+    }
+  }
+}

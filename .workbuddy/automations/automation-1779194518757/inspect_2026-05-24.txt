@@ -1,0 +1,77 @@
+=== 2026-05-20-task-5 ===
+MEMORY.md: 23.3 KB, mtime=2026-05-24T05:28
+2026-05-24.md: 15.4 KB, mtime=2026-05-24T05:37
+Key files found (61):
+  .workbuddy\artifacts\overview.md (1.0KB, 2026-05-24)
+  .workbuddy\automations\automation-1779194518757\memory.md (2.6KB, 2026-05-22)
+  .workbuddy\automations\automation-1779197196923\memory.md (15.6KB, 2026-05-24)
+  .workbuddy\memory\2026-05-20.md (2.8KB, 2026-05-20)
+  .workbuddy\memory\2026-05-21.md (2.0KB, 2026-05-21)
+  .workbuddy\memory\2026-05-22.md (15.3KB, 2026-05-22)
+  .workbuddy\memory\2026-05-23.md (12.5KB, 2026-05-23)
+  .workbuddy\memory\2026-05-24.md (15.4KB, 2026-05-24)
+  .workbuddy\memory\conversations\2026-05-20.md (2.5KB, 2026-05-24)
+  .workbuddy\memory\conversations\2026-05-21.md (2.2KB, 2026-05-24)
+  .workbuddy\memory\conversations\2026-05-22.md (2.5KB, 2026-05-24)
+  .workbuddy\memory\conversations\2026-05-23.md (5.0KB, 2026-05-24)
+  .workbuddy\memory\conversations\2026-05-24.md (4.6KB, 2026-05-24)
+  .workbuddy\memory\MEMORY.md (23.3KB, 2026-05-24)
+  .workbuddy\tmp\append_policysync_design.js (44.6KB, 2026-05-24)
+  .workbuddy\tmp\append_policysync_md.js (4.6KB, 2026-05-24)
+  .workbuddy\tmp\append_policysync_v2.js (4.9KB, 2026-05-24)
+  .workbuddy\tmp\append_policysync_v3.js (4.1KB, 2026-05-24)
+  .workbuddy\tmp\append_policysync_v4.js (4.7KB, 2026-05-24)
+  .workbuddy\tmp\check_completeness.js (1.7KB, 2026-05-24)
+  ... and 41 more
+
+=== active_meta_cognition ===
+MEMORY.md: MISSING
+2026-05-24.md: 0.6 KB, mtime=2026-05-23T18:56
+Key files found (126):
+  .workbuddy\automations\automation-1779194518757\memory.md (0.3KB, 2026-05-23)
+  .workbuddy\automations\automation-1779197196923\memory.md (4.9KB, 2026-05-24)
+  .workbuddy\automations\automation-1779438436121\memory.md (2.8KB, 2026-05-23)
+  .workbuddy\memory\2026-05-22.md (2.5KB, 2026-05-22)
+  .workbuddy\memory\2026-05-23.md (2.9KB, 2026-05-23)
+  .workbuddy\memory\2026-05-24.md (0.6KB, 2026-05-23)
+  active_tools\tool_caller.py (13.4KB, 2026-05-17)
+  active_tools\tool_decision.py (12.1KB, 2026-05-17)
+  active_tools\tool_registry.py (13.3KB, 2026-05-17)
+  active_tools\__init__.py (0.9KB, 2026-05-17)
+  agents\base_agent.py (3.4KB, 2026-05-17)
+  agents\challenger.py (4.2KB, 2026-05-17)
+  agents\checker.py (3.9KB, 2026-05-17)
+  agents\executor.py (7.7KB, 2026-05-17)
+  agents\orchestrator.py (9.0KB, 2026-05-17)
+  agents\__init__.py (0.4KB, 2026-05-17)
+  append_round5_v4.py (2.9KB, 2026-05-24)
+  apps\core\meta_cognition_service.py (9.2KB, 2026-05-24)
+  apps\core\services\B3_REANALYSIS_DISTILLATION_FIRST.md (35.5KB, 2026-05-22)
+  apps\core\services\B3_SERVICE_SPLIT_DESIGN.md (20.0KB, 2026-05-22)
+  ... and 106 more
+
+=== fw 8ii ===
+MEMORY.md: 8.8 KB, mtime=2026-05-24T04:07
+2026-05-24.md: 5.7 KB, mtime=2026-05-24T05:14
+Key files found (86):
+  .workbuddy\automations\automation-1779194518757\memory.md (1.0KB, 2026-05-23)
+  .workbuddy\automations\automation-1779197196923\memory.md (3.1KB, 2026-05-24)
+  .workbuddy\automations\automation-1779197196923\run_save_v7.js (3.0KB, 2026-05-24)
+  .workbuddy\automations\automation-1779197196923\save_conv.js (3.1KB, 2026-05-24)
+  .workbuddy\automations\automation-1779197196923\save_round.js (2.1KB, 2026-05-22)
+  .workbuddy\automations\automation-1779197196923\save_round6.js (1.7KB, 2026-05-24)
+  .workbuddy\automations\automation-1779438436121\memory.md (5.6KB, 2026-05-23)
+  .workbuddy\conv\2026-05-22.md (4.5KB, 2026-05-22)
+  .workbuddy\conv\2026-05-23.md (2.9KB, 2026-05-23)
+  .workbuddy\conv\2026-05-24.md (6.1KB, 2026-05-24)
+  .workbuddy\memory\2026-05-12.md (2.5KB, 2026-05-12)
+  .workbuddy\memory\2026-05-18.md (5.8KB, 2026-05-17)
+  .workbuddy\memory\2026-05-19.md (4.8KB, 2026-05-19)
+  .workbuddy\memory\2026-05-20.md (9.7KB, 2026-05-20)
+  .workbuddy\memory\2026-05-21.md (4.5KB, 2026-05-21)
+  .workbuddy\memory\2026-05-22.md (24.3KB, 2026-05-22)
+  .workbuddy\memory\2026-05-23.md (13.6KB, 2026-05-24)
+  .workbuddy\memory\2026-05-24.md (5.7KB, 2026-05-24)
+  .workbuddy\memory\2026-05-25.md (1.3KB, 2026-05-23)
+  .workbuddy\memory\conversations\2026-05-20.md (2.2KB, 2026-05-20)
+  ... and 66 more

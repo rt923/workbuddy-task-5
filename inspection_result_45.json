@@ -1,0 +1,134 @@
+{
+  "generatedAt": "2026-07-17T08:57:08.211Z",
+  "today": "2026-07-17",
+  "lastPatrolUTC": "2026-07-16T08:55:00.000Z",
+  "projects": [
+    {
+      "dir": "C:/Users/1/WorkBuddy/2026-05-20-task-5",
+      "exists": true,
+      "totalContentFiles": 103,
+      "newSinceLastPatrol": [
+        {
+          "rel": "_patrol_45.js",
+          "mtimeISO": "2026-07-17T08:57:01.817Z",
+          "sizeKB": 3.7,
+          "isPatrolInfra": true
+        },
+        {
+          "rel": "_patrol_44_finalize.js",
+          "mtimeISO": "2026-07-16T09:08:28.383Z",
+          "sizeKB": 1.5,
+          "isPatrolInfra": true
+        },
+        {
+          "rel": "inspection_result_44.json",
+          "mtimeISO": "2026-07-16T09:06:39.437Z",
+          "sizeKB": 2.8,
+          "isPatrolInfra": true
+        },
+        {
+          "rel": "inspection_report_2026-07-16.md",
+          "mtimeISO": "2026-07-16T09:06:39.265Z",
+          "sizeKB": 3.7,
+          "isPatrolInfra": true
+        },
+        {
+          "rel": "_patrol_44_dedup.js",
+          "mtimeISO": "2026-07-16T09:05:14.570Z",
+          "sizeKB": 1.7,
+          "isPatrolInfra": true
+        },
+        {
+          "rel": "2026-07-16.md",
+          "mtimeISO": "2026-07-16T09:01:00.233Z",
+          "sizeKB": 1.1,
+          "isPatrolInfra": false
+        },
+        {
+          "rel": "_patrol_44.js",
+          "mtimeISO": "2026-07-16T08:58:01.996Z",
+          "sizeKB": 3.5,
+          "isPatrolInfra": true
+        }
+      ],
+      "newContentNonInfra": [
+        {
+          "rel": "2026-07-16.md",
+          "mtimeISO": "2026-07-16T09:01:00.233Z",
+          "sizeKB": 1.1,
+          "isPatrolInfra": false
+        }
+      ]
+    },
+    {
+      "dir": "C:/Users/1/WorkBuddy/active_meta_cognition",
+      "exists": true,
+      "totalContentFiles": 198,
+      "newSinceLastPatrol": [
+        {
+          "rel": "_patrol_45_scan.json",
+          "mtimeISO": "2026-07-17T08:56:20.591Z",
+          "sizeKB": 8.7,
+          "isPatrolInfra": true
+        },
+        {
+          "rel": "_patrol_45.js",
+          "mtimeISO": "2026-07-17T08:56:11.903Z",
+          "sizeKB": 4.5,
+          "isPatrolInfra": true
+        },
+        {
+          "rel": "_patrol_44.js",
+          "mtimeISO": "2026-07-16T09:13:32.354Z",
+          "sizeKB": 5.9,
+          "isPatrolInfra": true
+        },
+        {
+          "rel": "_patrol_20260716.md",
+          "mtimeISO": "2026-07-16T09:12:51.749Z",
+          "sizeKB": 3.6,
+          "isPatrolInfra": true
+        }
+      ],
+      "newContentNonInfra": []
+    },
+    {
+      "dir": "C:/Users/1/Desktop/fw 8ii",
+      "exists": true,
+      "totalContentFiles": 156,
+      "newSinceLastPatrol": [
+        {
+          "rel": "_patrol_45_summary.json",
+          "mtimeISO": "2026-07-17T08:57:03.503Z",
+          "sizeKB": 3.9,
+          "isPatrolInfra": true
+        },
+        {
+          "rel": "_patrol_45.js",
+          "mtimeISO": "2026-07-17T08:56:56.892Z",
+          "sizeKB": 4.1,
+          "isPatrolInfra": true
+        },
+        {
+          "rel": "_patrol_44_summary.json",
+          "mtimeISO": "2026-07-16T09:08:02.148Z",
+          "sizeKB": 1.1,
+          "isPatrolInfra": true
+        },
+        {
+          "rel": "_patrol_44_reconcile.js",
+          "mtimeISO": "2026-07-16T09:05:10.872Z",
+          "sizeKB": 1.9,
+          "isPatrolInfra": true
+        },
+        {
+          "rel": "_patrol_44.js",
+          "mtimeISO": "2026-07-16T08:56:25.186Z",
+          "sizeKB": 4.1,
+          "isPatrolInfra": true
+        }
+      ],
+      "newContentNonInfra": []
+    }
+  ]
+}

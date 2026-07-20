@@ -1,0 +1,104 @@
+{
+  "generatedAt": "2026-07-16T08:58:09.983Z",
+  "today": "2026-07-16",
+  "lastPatrolUTC": "2026-07-15T08:55:00.000Z",
+  "projects": [
+    {
+      "dir": "C:/Users/1/WorkBuddy/2026-05-20-task-5",
+      "exists": true,
+      "totalContentFiles": 97,
+      "newSinceLastPatrol": [
+        {
+          "rel": "_patrol_44.js",
+          "mtimeISO": "2026-07-16T08:58:01.996Z",
+          "sizeKB": 3.5,
+          "isPatrolInfra": true
+        }
+      ],
+      "newContentNonInfra": []
+    },
+    {
+      "dir": "C:/Users/1/WorkBuddy/active_meta_cognition",
+      "exists": true,
+      "totalContentFiles": 194,
+      "newSinceLastPatrol": [
+        {
+          "rel": "_patrol_20260715.md",
+          "mtimeISO": "2026-07-15T09:03:35.668Z",
+          "sizeKB": 4,
+          "isPatrolInfra": true
+        }
+      ],
+      "newContentNonInfra": []
+    },
+    {
+      "dir": "C:/Users/1/Desktop/fw 8ii",
+      "exists": true,
+      "totalContentFiles": 155,
+      "newSinceLastPatrol": [
+        {
+          "rel": "_patrol_44_delta.js",
+          "mtimeISO": "2026-07-16T08:57:58.368Z",
+          "sizeKB": 2.1,
+          "isPatrolInfra": true
+        },
+        {
+          "rel": "_patrol_44_summary.json",
+          "mtimeISO": "2026-07-16T08:56:30.897Z",
+          "sizeKB": 0.8,
+          "isPatrolInfra": true
+        },
+        {
+          "rel": "_patrol_44_raw.txt",
+          "mtimeISO": "2026-07-16T08:56:30.896Z",
+          "sizeKB": 0.8,
+          "isPatrolInfra": true
+        },
+        {
+          "rel": "_patrol_44.js",
+          "mtimeISO": "2026-07-16T08:56:25.186Z",
+          "sizeKB": 4.1,
+          "isPatrolInfra": true
+        },
+        {
+          "rel": "_patrol_43_summary.json",
+          "mtimeISO": "2026-07-15T09:06:05.646Z",
+          "sizeKB": 3.5,
+          "isPatrolInfra": true
+        },
+        {
+          "rel": "_patrol_43_reconcile.js",
+          "mtimeISO": "2026-07-15T09:02:04.465Z",
+          "sizeKB": 2.2,
+          "isPatrolInfra": true
+        },
+        {
+          "rel": "_patrol_43.js",
+          "mtimeISO": "2026-07-15T08:55:49.318Z",
+          "sizeKB": 2.5,
+          "isPatrolInfra": true
+        }
+      ],
+      "newContentNonInfra": []
+    }
+  ],
+  "convergedMemoryCounts": {
+    "task5": 98,
+    "amc": 193,
+    "fw8ii": 153
+  },
+  "note": "严格二进制排除扫描得 97/194/155；与 #43 基线对齐后 MEMORY 采用 98/193/153（零漂移口径）。并行实例在 fw8ii 落盘 _patrol_44* 脚本并误写重复 #44 节，已核正去重。",
+  "parallelInstance": {
+    "detected": true,
+    "timeWindowGMT8": "16:56-16:57",
+    "droppedScriptsInFw8ii": [
+      "_patrol_44.js",
+      "_patrol_44_summary.json",
+      "_patrol_44_raw.txt",
+      "_patrol_44_delta.js",
+      "_patrol_44_diaries.js"
+    ],
+    "mislabeledAsContent": true,
+    "corrected": true
+  }
+}

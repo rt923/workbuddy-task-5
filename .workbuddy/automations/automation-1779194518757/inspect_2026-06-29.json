@@ -1,0 +1,2912 @@
+{
+  "C:/Users/1/WorkBuddy/2026-05-20-task-5": {
+    "fileCount": 138,
+    "files": [
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\artifacts\\overview.md",
+        "rel": "overview.md",
+        "size": 1038,
+        "mtime": "2026-05-24T04:02:55.730Z",
+        "name": "overview.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779194518757\\inspection_report_2026-05-24.md",
+        "rel": "inspection_report_2026-05-24.md",
+        "size": 3853,
+        "mtime": "2026-05-24T09:04:08.346Z",
+        "name": "inspection_report_2026-05-24.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779194518757\\inspection_report_2026-05-26.md",
+        "rel": "inspection_report_2026-05-26.md",
+        "size": 3978,
+        "mtime": "2026-05-26T09:04:22.927Z",
+        "name": "inspection_report_2026-05-26.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779194518757\\inspect_2026-05-24.txt",
+        "rel": "inspect_2026-05-24.txt",
+        "size": 4081,
+        "mtime": "2026-05-24T09:00:41.792Z",
+        "name": "inspect_2026-05-24.txt"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779194518757\\inspect_2026-05-26.js",
+        "rel": "inspect_2026-05-26.js",
+        "size": 10896,
+        "mtime": "2026-05-26T09:03:55.920Z",
+        "name": "inspect_2026-05-26.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779194518757\\inspect_2026-06-04.js",
+        "rel": "inspect_2026-06-04.js",
+        "size": 6031,
+        "mtime": "2026-06-04T09:00:17.891Z",
+        "name": "inspect_2026-06-04.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779194518757\\inspect_full.js",
+        "rel": "inspect_full.js",
+        "size": 7559,
+        "mtime": "2026-05-24T09:03:59.679Z",
+        "name": "inspect_full.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779194518757\\inspect_report_2026-05-24.md",
+        "rel": "inspect_report_2026-05-24.md",
+        "size": 3535,
+        "mtime": "2026-05-24T09:01:00.755Z",
+        "name": "inspect_report_2026-05-24.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779194518757\\inspect_result_2026-06-04.json",
+        "rel": "inspect_result_2026-06-04.json",
+        "size": 7945,
+        "mtime": "2026-06-04T09:01:04.956Z",
+        "name": "inspect_result_2026-06-04.json"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779194518757\\inspect_today.js",
+        "rel": "inspect_today.js",
+        "size": 2524,
+        "mtime": "2026-06-29T00:24:24.181Z",
+        "name": "inspect_today.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779194518757\\memory.md",
+        "rel": "memory.md",
+        "size": 4189,
+        "mtime": "2026-06-18T09:20:48.103Z",
+        "name": "memory.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779197196923\\check_files.js",
+        "rel": "check_files.js",
+        "size": 991,
+        "mtime": "2026-05-28T02:25:59.010Z",
+        "name": "check_files.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779197196923\\inspect.js",
+        "rel": "inspect.js",
+        "size": 6220,
+        "mtime": "2026-05-26T22:24:15.896Z",
+        "name": "inspect.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779197196923\\memory.md",
+        "rel": "memory.md",
+        "size": 1235,
+        "mtime": "2026-06-29T00:23:50.073Z",
+        "name": "memory.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779197196923\\patrol.js",
+        "rel": "patrol.js",
+        "size": 7157,
+        "mtime": "2026-05-28T20:13:29.988Z",
+        "name": "patrol.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779197196923\\patrol_conversations.js",
+        "rel": "patrol_conversations.js",
+        "size": 6195,
+        "mtime": "2026-06-01T00:48:22.976Z",
+        "name": "patrol_conversations.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779197196923\\_inspect_days_temp.js",
+        "rel": "_inspect_days_temp.js",
+        "size": 848,
+        "mtime": "2026-06-22T06:07:36.797Z",
+        "name": "_inspect_days_temp.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779197196923\\_inspect_handoff_temp.js",
+        "rel": "_inspect_handoff_temp.js",
+        "size": 614,
+        "mtime": "2026-06-22T06:02:04.006Z",
+        "name": "_inspect_handoff_temp.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779197196923\\_inspect_state_temp.js",
+        "rel": "_inspect_state_temp.js",
+        "size": 1169,
+        "mtime": "2026-06-22T05:58:27.709Z",
+        "name": "_inspect_state_temp.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779197196923\\_inspect_temp.js",
+        "rel": "_inspect_temp.js",
+        "size": 727,
+        "mtime": "2026-06-22T05:58:27.709Z",
+        "name": "_inspect_temp.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779197196923\\_patrol_41.js",
+        "rel": "_patrol_41.js",
+        "size": 4714,
+        "mtime": "2026-06-18T05:24:28.797Z",
+        "name": "_patrol_41.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\automation-1779438436121\\memory.md",
+        "rel": "memory.md",
+        "size": 6683,
+        "mtime": "2026-06-29T00:23:40.012Z",
+        "name": "memory.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\inspect.js",
+        "rel": "inspect.js",
+        "size": 4533,
+        "mtime": "2026-05-30T23:31:54.745Z",
+        "name": "inspect.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\inspect_conv.js",
+        "rel": "inspect_conv.js",
+        "size": 8777,
+        "mtime": "2026-05-27T11:16:26.019Z",
+        "name": "inspect_conv.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\automations\\inspect_conversations.js",
+        "rel": "inspect_conversations.js",
+        "size": 4799,
+        "mtime": "2026-05-30T21:17:05.289Z",
+        "name": "inspect_conversations.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-05-20.md",
+        "rel": "2026-05-20.md",
+        "size": 2908,
+        "mtime": "2026-05-20T02:58:07.544Z",
+        "name": "2026-05-20.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-05-21.md",
+        "rel": "2026-05-21.md",
+        "size": 2080,
+        "mtime": "2026-05-21T11:27:38.375Z",
+        "name": "2026-05-21.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-05-22.md",
+        "rel": "2026-05-22.md",
+        "size": 15644,
+        "mtime": "2026-05-22T15:38:56.468Z",
+        "name": "2026-05-22.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-05-23.md",
+        "rel": "2026-05-23.md",
+        "size": 12834,
+        "mtime": "2026-05-23T15:50:07.295Z",
+        "name": "2026-05-23.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-05-24.md",
+        "rel": "2026-05-24.md",
+        "size": 2938,
+        "mtime": "2026-05-24T09:06:54.797Z",
+        "name": "2026-05-24.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-05-25.md",
+        "rel": "2026-05-25.md",
+        "size": 2089,
+        "mtime": "2026-05-25T10:42:29.659Z",
+        "name": "2026-05-25.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-05-26.md",
+        "rel": "2026-05-26.md",
+        "size": 339,
+        "mtime": "2026-05-26T09:08:15.339Z",
+        "name": "2026-05-26.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-05-27.md",
+        "rel": "2026-05-27.md",
+        "size": 1076,
+        "mtime": "2026-05-27T09:17:18.708Z",
+        "name": "2026-05-27.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-05-28.md",
+        "rel": "2026-05-28.md",
+        "size": 685,
+        "mtime": "2026-05-28T09:10:30.327Z",
+        "name": "2026-05-28.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-05-29.md",
+        "rel": "2026-05-29.md",
+        "size": 824,
+        "mtime": "2026-05-29T09:11:41.249Z",
+        "name": "2026-05-29.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-05-30.md",
+        "rel": "2026-05-30.md",
+        "size": 1740,
+        "mtime": "2026-05-30T09:32:45.051Z",
+        "name": "2026-05-30.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-05-31.md",
+        "rel": "2026-05-31.md",
+        "size": 1452,
+        "mtime": "2026-05-31T09:24:45.578Z",
+        "name": "2026-05-31.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-06-02.md",
+        "rel": "2026-06-02.md",
+        "size": 959,
+        "mtime": "2026-06-02T07:47:03.137Z",
+        "name": "2026-06-02.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-06-03.md",
+        "rel": "2026-06-03.md",
+        "size": 669,
+        "mtime": "2026-06-03T09:20:10.509Z",
+        "name": "2026-06-03.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-06-04.md",
+        "rel": "2026-06-04.md",
+        "size": 749,
+        "mtime": "2026-06-04T09:14:49.887Z",
+        "name": "2026-06-04.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-06-05.md",
+        "rel": "2026-06-05.md",
+        "size": 700,
+        "mtime": "2026-06-05T09:23:42.437Z",
+        "name": "2026-06-05.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-06-07.md",
+        "rel": "2026-06-07.md",
+        "size": 336,
+        "mtime": "2026-06-07T11:59:30.178Z",
+        "name": "2026-06-07.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-06-09.md",
+        "rel": "2026-06-09.md",
+        "size": 3912,
+        "mtime": "2026-06-09T07:59:14.320Z",
+        "name": "2026-06-09.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-06-10.md",
+        "rel": "2026-06-10.md",
+        "size": 2150,
+        "mtime": "2026-06-10T01:04:09.459Z",
+        "name": "2026-06-10.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-06-11.md",
+        "rel": "2026-06-11.md",
+        "size": 2515,
+        "mtime": "2026-06-11T09:15:36.586Z",
+        "name": "2026-06-11.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-06-12.md",
+        "rel": "2026-06-12.md",
+        "size": 1100,
+        "mtime": "2026-06-12T09:04:23.655Z",
+        "name": "2026-06-12.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-06-15.md",
+        "rel": "2026-06-15.md",
+        "size": 859,
+        "mtime": "2026-06-15T09:29:16.248Z",
+        "name": "2026-06-15.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-06-16.md",
+        "rel": "2026-06-16.md",
+        "size": 510,
+        "mtime": "2026-06-16T09:16:08.898Z",
+        "name": "2026-06-16.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-06-17.md",
+        "rel": "2026-06-17.md",
+        "size": 1527,
+        "mtime": "2026-06-17T09:25:45.889Z",
+        "name": "2026-06-17.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-06-18.md",
+        "rel": "2026-06-18.md",
+        "size": 1942,
+        "mtime": "2026-06-18T09:08:38.859Z",
+        "name": "2026-06-18.md"
+      }
+    ],
+    "sample": [
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-06-26.md",
+        "rel": "2026-06-26.md",
+        "size": 254,
+        "mtime": "2026-06-26T08:58:21.640Z",
+        "name": "2026-06-26.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\conversations\\2026-05-20.md",
+        "rel": "2026-05-20.md",
+        "size": 2611,
+        "mtime": "2026-05-24T05:35:11.040Z",
+        "name": "2026-05-20.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\conversations\\2026-05-21.md",
+        "rel": "2026-05-21.md",
+        "size": 2224,
+        "mtime": "2026-05-24T05:35:26.458Z",
+        "name": "2026-05-21.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\conversations\\2026-05-22.md",
+        "rel": "2026-05-22.md",
+        "size": 2610,
+        "mtime": "2026-05-24T05:35:43.266Z",
+        "name": "2026-05-22.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\conversations\\2026-05-23.md",
+        "rel": "2026-05-23.md",
+        "size": 5100,
+        "mtime": "2026-05-24T05:36:07.026Z",
+        "name": "2026-05-23.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\conversations\\2026-05-24.md",
+        "rel": "2026-05-24.md",
+        "size": 4723,
+        "mtime": "2026-05-24T05:36:32.883Z",
+        "name": "2026-05-24.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\conversations\\2026-05-25.md",
+        "rel": "2026-05-25.md",
+        "size": 701,
+        "mtime": "2026-05-25T10:39:31.693Z",
+        "name": "2026-05-25.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\MEMORY.md",
+        "rel": "MEMORY.md",
+        "size": 3881,
+        "mtime": "2026-06-26T09:00:31.835Z",
+        "name": "MEMORY.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\scripts\\sync_conversation_today.py",
+        "rel": "sync_conversation_today.py",
+        "size": 4343,
+        "mtime": "2026-05-25T10:39:21.299Z",
+        "name": "sync_conversation_today.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\scripts\\test_mcporter.py",
+        "rel": "test_mcporter.py",
+        "size": 830,
+        "mtime": "2026-05-25T10:40:05.265Z",
+        "name": "test_mcporter.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\tmp\\append_policysync_design.js",
+        "rel": "append_policysync_design.js",
+        "size": 45655,
+        "mtime": "2026-05-24T04:08:48.721Z",
+        "name": "append_policysync_design.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\tmp\\append_policysync_md.js",
+        "rel": "append_policysync_md.js",
+        "size": 4682,
+        "mtime": "2026-05-24T04:14:16.768Z",
+        "name": "append_policysync_md.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\tmp\\append_policysync_v2.js",
+        "rel": "append_policysync_v2.js",
+        "size": 5029,
+        "mtime": "2026-05-24T04:10:39.539Z",
+        "name": "append_policysync_v2.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\tmp\\append_policysync_v3.js",
+        "rel": "append_policysync_v3.js",
+        "size": 4190,
+        "mtime": "2026-05-24T04:12:23.605Z",
+        "name": "append_policysync_v3.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\tmp\\append_policysync_v4.js",
+        "rel": "append_policysync_v4.js",
+        "size": 4769,
+        "mtime": "2026-05-24T04:14:49.053Z",
+        "name": "append_policysync_v4.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\tmp\\check_completeness.js",
+        "rel": "check_completeness.js",
+        "size": 1726,
+        "mtime": "2026-05-24T04:17:40.375Z",
+        "name": "check_completeness.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\tmp\\check_doc_state.js",
+        "rel": "check_doc_state.js",
+        "size": 1091,
+        "mtime": "2026-05-24T04:16:47.721Z",
+        "name": "check_doc_state.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\tmp\\insert_feedbackservice.js",
+        "rel": "insert_feedbackservice.js",
+        "size": 4399,
+        "mtime": "2026-05-24T04:29:26.067Z",
+        "name": "insert_feedbackservice.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\tmp\\insert_policysync_remaining.js",
+        "rel": "insert_policysync_remaining.js",
+        "size": 3504,
+        "mtime": "2026-05-24T04:18:26.223Z",
+        "name": "insert_policysync_remaining.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\tmp\\policysync_design_content.md",
+        "rel": "policysync_design_content.md",
+        "size": 43518,
+        "mtime": "2026-05-24T04:08:57.798Z",
+        "name": "policysync_design_content.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\tmp\\read_doc_content.js",
+        "rel": "read_doc_content.js",
+        "size": 1214,
+        "mtime": "2026-05-24T04:17:18.504Z",
+        "name": "read_doc_content.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\tmp\\verify_classnames.js",
+        "rel": "verify_classnames.js",
+        "size": 1344,
+        "mtime": "2026-05-24T04:19:45.029Z",
+        "name": "verify_classnames.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\tmp\\verify_final.js",
+        "rel": "verify_final.js",
+        "size": 1628,
+        "mtime": "2026-05-24T04:19:23.364Z",
+        "name": "verify_final.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\AI热点_2026-05-29.md",
+        "rel": "AI热点_2026-05-29.md",
+        "size": 18578,
+        "mtime": "2026-05-28T19:50:59.572Z",
+        "name": "AI热点_2026-05-29.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\api-docs-index.png",
+        "rel": "api-docs-index.png",
+        "size": 65811,
+        "mtime": "2026-05-21T10:14:07.249Z",
+        "name": "api-docs-index.png"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\append_log.js",
+        "rel": "append_log.js",
+        "size": 685,
+        "mtime": "2026-05-21T11:27:33.439Z",
+        "name": "append_log.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\append_round_23.js",
+        "rel": "append_round_23.js",
+        "size": 3928,
+        "mtime": "2026-05-22T16:16:13.701Z",
+        "name": "append_round_23.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\append_round_24.js",
+        "rel": "append_round_24.js",
+        "size": 2612,
+        "mtime": "2026-05-22T16:35:34.154Z",
+        "name": "append_round_24.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\append_round_25.js",
+        "rel": "append_round_25.js",
+        "size": 3304,
+        "mtime": "2026-05-22T17:17:14.025Z",
+        "name": "append_round_25.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\apps\\core\\services\\B3_V2_ARCHITECTURE_HEALTH_ASSESSMENT.md",
+        "rel": "B3_V2_ARCHITECTURE_HEALTH_ASSESSMENT.md",
+        "size": 15114,
+        "mtime": "2026-05-23T14:07:07.795Z",
+        "name": "B3_V2_ARCHITECTURE_HEALTH_ASSESSMENT.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\apps\\core\\services\\B3_V2_ARCHITECTURE_OVERVIEW.md",
+        "rel": "B3_V2_ARCHITECTURE_OVERVIEW.md",
+        "size": 26711,
+        "mtime": "2026-06-09T07:45:11.214Z",
+        "name": "B3_V2_ARCHITECTURE_OVERVIEW.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\apps\\core\\services\\B3_V2_ARCHITECTURE_REASONING_DEEP_DIVE.md",
+        "rel": "B3_V2_ARCHITECTURE_REASONING_DEEP_DIVE.md",
+        "size": 53736,
+        "mtime": "2026-05-23T15:28:27.906Z",
+        "name": "B3_V2_ARCHITECTURE_REASONING_DEEP_DIVE.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\apps\\core\\services\\B3_V2_CROSS_SERVICE_DESIGN.md",
+        "rel": "B3_V2_CROSS_SERVICE_DESIGN.md",
+        "size": 45172,
+        "mtime": "2026-05-22T17:16:18.016Z",
+        "name": "B3_V2_CROSS_SERVICE_DESIGN.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\apps\\core\\services\\B3_V2_FALSIFIABLE_CLAIMS.md",
+        "rel": "B3_V2_FALSIFIABLE_CLAIMS.md",
+        "size": 33445,
+        "mtime": "2026-05-23T15:06:08.226Z",
+        "name": "B3_V2_FALSIFIABLE_CLAIMS.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\apps\\core\\services\\DATA_QUALITY_SERVICE_DESIGN.md",
+        "rel": "DATA_QUALITY_SERVICE_DESIGN.md",
+        "size": 40023,
+        "mtime": "2026-05-23T16:54:08.367Z",
+        "name": "DATA_QUALITY_SERVICE_DESIGN.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\apps\\core\\services\\DISTILLATION_SERVICE_DESIGN.md",
+        "rel": "DISTILLATION_SERVICE_DESIGN.md",
+        "size": 64270,
+        "mtime": "2026-05-24T04:00:55.201Z",
+        "name": "DISTILLATION_SERVICE_DESIGN.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\apps\\core\\services\\FEEDBACK_SERVICE_DESIGN.md",
+        "rel": "FEEDBACK_SERVICE_DESIGN.md",
+        "size": 61936,
+        "mtime": "2026-05-24T04:27:42.116Z",
+        "name": "FEEDBACK_SERVICE_DESIGN.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\apps\\core\\services\\MODEL_ROUTER_SERVICE_DESIGN.md",
+        "rel": "MODEL_ROUTER_SERVICE_DESIGN.md",
+        "size": 33518,
+        "mtime": "2026-05-22T16:14:52.086Z",
+        "name": "MODEL_ROUTER_SERVICE_DESIGN.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\apps\\core\\services\\POLICY_SYNC_SERVICE_DESIGN.md",
+        "rel": "POLICY_SYNC_SERVICE_DESIGN.md",
+        "size": 44274,
+        "mtime": "2026-05-24T04:10:21.247Z",
+        "name": "POLICY_SYNC_SERVICE_DESIGN.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\auto_save_conv.js",
+        "rel": "auto_save_conv.js",
+        "size": 1969,
+        "mtime": "2026-05-21T03:16:52.845Z",
+        "name": "auto_save_conv.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\codebuddy-api-docs.png",
+        "rel": "codebuddy-api-docs.png",
+        "size": 90185,
+        "mtime": "2026-05-21T10:13:45.667Z",
+        "name": "codebuddy-api-docs.png"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\CodeBuddy_API文档_结构化知识库.md",
+        "rel": "CodeBuddy_API文档_结构化知识库.md",
+        "size": 15646,
+        "mtime": "2026-05-21T10:43:17.395Z",
+        "name": "CodeBuddy_API文档_结构化知识库.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\COLLAB_STATE.json",
+        "rel": "COLLAB_STATE.json",
+        "size": 23964,
+        "mtime": "2026-06-09T07:46:19.655Z",
+        "name": "COLLAB_STATE.json"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\create_diaries.js",
+        "rel": "create_diaries.js",
+        "size": 4241,
+        "mtime": "2026-05-25T10:21:24.226Z",
+        "name": "create_diaries.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\inspection_report_2026-05-29.md",
+        "rel": "inspection_report_2026-05-29.md",
+        "size": 4357,
+        "mtime": "2026-05-29T09:11:24.366Z",
+        "name": "inspection_report_2026-05-29.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\inspection_report_2026-05-30.md",
+        "rel": "inspection_report_2026-05-30.md",
+        "size": 2628,
+        "mtime": "2026-05-30T09:43:01.228Z",
+        "name": "inspection_report_2026-05-30.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\inspection_report_2026-06-15.md",
+        "rel": "inspection_report_2026-06-15.md",
+        "size": 3796,
+        "mtime": "2026-06-15T09:14:45.184Z",
+        "name": "inspection_report_2026-06-15.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\inspection_result.json",
+        "rel": "inspection_result.json",
+        "size": 31244,
+        "mtime": "2026-05-30T09:04:03.717Z",
+        "name": "inspection_result.json"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\inspection_result_2026-06-15.json",
+        "rel": "inspection_result_2026-06-15.json",
+        "size": 4277,
+        "mtime": "2026-06-15T09:14:45.187Z",
+        "name": "inspection_result_2026-06-15.json"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\inspection_result_28.json",
+        "rel": "inspection_result_28.json",
+        "size": 2120,
+        "mtime": "2026-06-16T09:00:38.663Z",
+        "name": "inspection_result_28.json"
+      }
+    ],
+    "memory": {
+      "memPath": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\MEMORY.md",
+      "mem": "# MEMORY.md — 长期记忆\n\n## 巡检状态 (2026-06-26 #31)\n\n- **文件总数**: 64 (排除 __pycache__+.git+node_modules+.workbuddy) | **设计文档**: 6 | **脚本**: 39 | **中间产物**: 2 (txt)\n- 纯设计阶段稳定，+2 文件 vs #30（计数口径调整）\n- 5 个跨项目引用（文件在 active_meta_cognition），非真实缺失\n- COLLAB_STATE.json: 2026-06-09T15:28（17天前，设计冻结阶段正常）\n- ⚠️ **旧日记归档**: 8篇 >=30天 (05-20~05-27) 待归档\n- ⚠️ **残留**: `subchunk_0_0.txt` + `subchunk_0_1.txt`（05-28, 120B+1309B）— 第9次提醒，可安全清理\n- ⚠️ **嵌套目录**: conversations/ 下无文件（已清空或已迁移），目录可删除\n- ⚠️ **巡检脚本累积**: 多个 _patrol_*.js，建议清理旧版保留最新\n\n## 项目约定\n\n- 中文输出，表格/层级/步骤优先\n- 文件 I/O 用 Node.js fs + UTF-8（避免 PowerShell GBK 乱码）\n- 产出写共享层：腾讯文档 或 本地 Markdown\n\n## 环境与工具链\n\n- **硬件**: Windows + Cursor，AMD 890M GPU (20GB VRAM)\n- **运行时**: Python 3.12.10, Node 24.15.0, Playwright CLI + Edge\n- **腾讯文档**: LpoXmiLedEBK (Word, version≥263), AI 标注必须写 session-id\n- **mcporter**: Node.js execSync + cmd.exe shell 传递 JSON 参数（禁用 PowerShell）\n- **文档类型识别**: smartcanvas.* vs doc.*；400008 → 改用 doc.*\n\n## CodeBuddy API 文档\n\n- **OpenAPI Spec**: https://www.codebuddy.cn/apiDocs/api.yaml\n- **基础路径**: {serviceHost}/api/v1 | **标准域名**: https://api.copilot.tencent.com\n- **认证**: Bearer Token | **格式**: OpenAPI 3.0.0, Stoplight Elements 渲染\n- **知识库**: CodeBuddy_API文档_结构化知识库.md（7 大类 40+ API）\n\n## 腾讯文档教程\n\n- **旧教程 URL 已失效**: docs.qq.com/doc/p/ 系列\n- **替代入口**: kf.qq.com/product/txwd.html（腾讯客服帮助中心）\n- **产出**: 腾讯文档教程_结构化整理.md（PPT + Word，9 品类待抓取）\n\n## 中间产物清单\n\n跨 session 对话保存脚本（非核心产出）：save_conv*.js append_*.js auto_save_conv.js update_memory.js inspect_*.js create_diaries.js COLLAB_STATE.json（~30 js 文件）\n\n~~⚠️ 可清理文件~~ ✅ 已清理 (2026-06-09):\n- .playwright-cli/: 23 个 05-21 调试残留 — 已删除\n- chunk_*.txt + insert_chunk_*.txt: 12 个文档同步中间产物 — 已删除\n\n## B3 v2 架构（设计完成 100%，实现完成 100%）\n\n**5 Service 蒸馏链路**（Stage 0-6 → PolicySync → Router → Feedback 闭环）:\n\n| Service | 设计文档 | 实现 | 测试 |\n|---------|---------|------|------|\n| DataQualityService | DATA_QUALITY_SERVICE_DESIGN.md (1120行) | ✅ | 32/32 |\n| DistillationService | DISTILLATION_SERVICE_DESIGN.md (~850行) | ✅ | 29/29 |\n| PolicySyncService | POLICY_SYNC_SERVICE_DESIGN.md (~700行) | ✅ | 40/40 |\n| ModelRouterService | MODEL_ROUTER_SERVICE_DESIGN.md (1348行) | ✅ | 108/108 |\n| FeedbackService | FEEDBACK_SERVICE_DESIGN.md (~900行) | ✅ | 45/45 |\n\n**关键设计文档**（跨项目，位于 active_meta_cognition/apps/core/services/）:\n- B3_V2_CROSS_SERVICE_DESIGN.md — 横向拉通 14 节\n- B3_V2_ARCHITECTURE_HEALTH_ASSESSMENT.md — 健康度 6.8/10\n- B3_V2_FALSIFIABLE_CLAIMS.md — 36 条可证伪论断\n- B3_V2_ARCHITECTURE_REASONING_DEEP_DIVE.md — 深度拆解\n\n**ModelRouterService 核心**：三层路由（意图→资源→降级），4 专项模型 ~2.7GB VRAM 峰值，缓存命中>80%，降级率<5%\n\n**2513bc85 协作**：设计交付完成 (05-23)，接收确认 (05-23)，Phase 1-5 全量实现 108/108 测试全绿\n\n## 知识资产\n\n- **模型能力搬运方法谱系**: 6 条方法（蒸馏/量化/剪枝/LoRA+投机解码/知识提取），AMD 890M/20GB 战术：QLoRA + INT4 量化\n- **B3 v2 深度解读**: 腾讯文档 LPfIRhesDCpR\n- **蒸馏方法论文档**: 腾讯文档 LESInuzkGvsB\n",
+      "todayPath": "C:\\Users\\1\\WorkBuddy\\2026-05-20-task-5\\.workbuddy\\memory\\2026-06-29.md",
+      "todayContent": null
+    },
+    "fileList": [
+      "overview.md",
+      "inspection_report_2026-05-24.md",
+      "inspection_report_2026-05-26.md",
+      "inspect_2026-05-24.txt",
+      "inspect_2026-05-26.js",
+      "inspect_2026-06-04.js",
+      "inspect_full.js",
+      "inspect_report_2026-05-24.md",
+      "inspect_result_2026-06-04.json",
+      "inspect_today.js",
+      "memory.md",
+      "check_files.js",
+      "inspect.js",
+      "memory.md",
+      "patrol.js",
+      "patrol_conversations.js",
+      "_inspect_days_temp.js",
+      "_inspect_handoff_temp.js",
+      "_inspect_state_temp.js",
+      "_inspect_temp.js",
+      "_patrol_41.js",
+      "memory.md",
+      "inspect.js",
+      "inspect_conv.js",
+      "inspect_conversations.js",
+      "2026-05-20.md",
+      "2026-05-21.md",
+      "2026-05-22.md",
+      "2026-05-23.md",
+      "2026-05-24.md",
+      "2026-05-25.md",
+      "2026-05-26.md",
+      "2026-05-27.md",
+      "2026-05-28.md",
+      "2026-05-29.md",
+      "2026-05-30.md",
+      "2026-05-31.md",
+      "2026-06-02.md",
+      "2026-06-03.md",
+      "2026-06-04.md",
+      "2026-06-05.md",
+      "2026-06-07.md",
+      "2026-06-09.md",
+      "2026-06-10.md",
+      "2026-06-11.md",
+      "2026-06-12.md",
+      "2026-06-15.md",
+      "2026-06-16.md",
+      "2026-06-17.md",
+      "2026-06-18.md",
+      "2026-06-26.md",
+      "2026-05-20.md",
+      "2026-05-21.md",
+      "2026-05-22.md",
+      "2026-05-23.md",
+      "2026-05-24.md",
+      "2026-05-25.md",
+      "MEMORY.md",
+      "sync_conversation_today.py",
+      "test_mcporter.py",
+      "append_policysync_design.js",
+      "append_policysync_md.js",
+      "append_policysync_v2.js",
+      "append_policysync_v3.js",
+      "append_policysync_v4.js",
+      "check_completeness.js",
+      "check_doc_state.js",
+      "insert_feedbackservice.js",
+      "insert_policysync_remaining.js",
+      "policysync_design_content.md",
+      "read_doc_content.js",
+      "verify_classnames.js",
+      "verify_final.js",
+      "AI热点_2026-05-29.md",
+      "api-docs-index.png",
+      "append_log.js",
+      "append_round_23.js",
+      "append_round_24.js",
+      "append_round_25.js",
+      "B3_V2_ARCHITECTURE_HEALTH_ASSESSMENT.md",
+      "B3_V2_ARCHITECTURE_OVERVIEW.md",
+      "B3_V2_ARCHITECTURE_REASONING_DEEP_DIVE.md",
+      "B3_V2_CROSS_SERVICE_DESIGN.md",
+      "B3_V2_FALSIFIABLE_CLAIMS.md",
+      "DATA_QUALITY_SERVICE_DESIGN.md",
+      "DISTILLATION_SERVICE_DESIGN.md",
+      "FEEDBACK_SERVICE_DESIGN.md",
+      "MODEL_ROUTER_SERVICE_DESIGN.md",
+      "POLICY_SYNC_SERVICE_DESIGN.md",
+      "auto_save_conv.js",
+      "codebuddy-api-docs.png",
+      "CodeBuddy_API文档_结构化知识库.md",
+      "COLLAB_STATE.json",
+      "create_diaries.js",
+      "inspection_report_2026-05-29.md",
+      "inspection_report_2026-05-30.md",
+      "inspection_report_2026-06-15.md",
+      "inspection_result.json",
+      "inspection_result_2026-06-15.json",
+      "inspection_result_28.json",
+      "inspection_result_30.json",
+      "inspect_all.js",
+      "inspect_conv.js",
+      "inspect_conversations.js",
+      "inspect_full.js",
+      "inspect_fw8ii.js",
+      "list_conv.js",
+      "MODEL_ROUTER_SERVICE_HANDOFF.md",
+      "save_conv.js",
+      "save_conv_v2.js",
+      "save_round_10.js",
+      "save_round_11.js",
+      "save_round_12.js",
+      "save_round_13.js",
+      "save_round_14.js",
+      "save_round_15.js",
+      "save_round_16.js",
+      "save_round_17.js",
+      "save_round_24.js",
+      "save_round_7.js",
+      "save_round_8.js",
+      "save_round_9.js",
+      "save_round_today.js",
+      "subchunk_0_0.txt",
+      "subchunk_0_1.txt",
+      "update_memory.js",
+      "2026-05-20.md",
+      "write_report.js",
+      "_patrol_23.js",
+      "_patrol_26.js",
+      "_patrol_27.js",
+      "_patrol_28.js",
+      "_patrol_29.js",
+      "_patrol_29_update.js",
+      "_patrol_30.js",
+      "_patrol_32.js",
+      "_patrol_update.js",
+      "腾讯文档教程_结构化整理.md"
+    ]
+  },
+  "C:/Users/1/WorkBuddy/active_meta_cognition": {
+    "fileCount": 413,
+    "files": [
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.pytest_cache\\CACHEDIR.TAG",
+        "rel": "CACHEDIR.TAG",
+        "size": 191,
+        "mtime": "2026-05-24T03:47:04.785Z",
+        "name": "CACHEDIR.TAG"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.pytest_cache\\README.md",
+        "rel": "README.md",
+        "size": 310,
+        "mtime": "2026-05-24T03:47:04.785Z",
+        "name": "README.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.pytest_cache\\v\\cache\\lastfailed",
+        "rel": "lastfailed",
+        "size": 4317,
+        "mtime": "2026-05-27T11:08:20.835Z",
+        "name": "lastfailed"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.pytest_cache\\v\\cache\\nodeids",
+        "rel": "nodeids",
+        "size": 56578,
+        "mtime": "2026-05-27T11:08:34.793Z",
+        "name": "nodeids"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\automations\\automation-1779194518757\\memory.md",
+        "rel": "memory.md",
+        "size": 1467,
+        "mtime": "2026-06-18T09:17:54.026Z",
+        "name": "memory.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\automations\\automation-1779194518757\\patrol_14.js",
+        "rel": "patrol_14.js",
+        "size": 3984,
+        "mtime": "2026-06-02T01:01:14.714Z",
+        "name": "patrol_14.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\automations\\automation-1779194518757\\patrol_2026-06-17.js",
+        "rel": "patrol_2026-06-17.js",
+        "size": 6363,
+        "mtime": "2026-06-17T08:59:27.258Z",
+        "name": "patrol_2026-06-17.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\automations\\automation-1779194518757\\patrol_data_2026-06-17.json",
+        "rel": "patrol_data_2026-06-17.json",
+        "size": 3264,
+        "mtime": "2026-06-17T08:59:43.396Z",
+        "name": "patrol_data_2026-06-17.json"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\automations\\automation-1779197196923\\memory.md",
+        "rel": "memory.md",
+        "size": 5965,
+        "mtime": "2026-05-30T09:39:12.689Z",
+        "name": "memory.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\automations\\automation-1779438436121\\memory.md",
+        "rel": "memory.md",
+        "size": 3717,
+        "mtime": "2026-05-25T02:06:20.965Z",
+        "name": "memory.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-05-22.md",
+        "rel": "2026-05-22.md",
+        "size": 2528,
+        "mtime": "2026-05-22T13:54:04.007Z",
+        "name": "2026-05-22.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-05-23.md",
+        "rel": "2026-05-23.md",
+        "size": 2970,
+        "mtime": "2026-05-23T14:53:12.394Z",
+        "name": "2026-05-23.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-05-24.md",
+        "rel": "2026-05-24.md",
+        "size": 2601,
+        "mtime": "2026-05-24T09:03:59.788Z",
+        "name": "2026-05-24.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-05-25.md",
+        "rel": "2026-05-25.md",
+        "size": 996,
+        "mtime": "2026-05-25T10:21:28.014Z",
+        "name": "2026-05-25.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-05-26.md",
+        "rel": "2026-05-26.md",
+        "size": 1954,
+        "mtime": "2026-05-26T09:08:15.338Z",
+        "name": "2026-05-26.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-05-27.md",
+        "rel": "2026-05-27.md",
+        "size": 1626,
+        "mtime": "2026-05-27T09:11:55.213Z",
+        "name": "2026-05-27.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-05-28.md",
+        "rel": "2026-05-28.md",
+        "size": 1171,
+        "mtime": "2026-05-28T13:26:16.710Z",
+        "name": "2026-05-28.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-05-29.md",
+        "rel": "2026-05-29.md",
+        "size": 636,
+        "mtime": "2026-05-29T09:11:41.249Z",
+        "name": "2026-05-29.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-05-30.md",
+        "rel": "2026-05-30.md",
+        "size": 1538,
+        "mtime": "2026-05-30T09:34:33.524Z",
+        "name": "2026-05-30.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-05-31.md",
+        "rel": "2026-05-31.md",
+        "size": 930,
+        "mtime": "2026-05-31T09:26:13.945Z",
+        "name": "2026-05-31.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-06-02.md",
+        "rel": "2026-06-02.md",
+        "size": 693,
+        "mtime": "2026-06-02T00:56:44.616Z",
+        "name": "2026-06-02.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-06-03.md",
+        "rel": "2026-06-03.md",
+        "size": 1009,
+        "mtime": "2026-06-03T09:12:39.069Z",
+        "name": "2026-06-03.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-06-04.md",
+        "rel": "2026-06-04.md",
+        "size": 578,
+        "mtime": "2026-06-04T09:12:50.903Z",
+        "name": "2026-06-04.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-06-05.md",
+        "rel": "2026-06-05.md",
+        "size": 744,
+        "mtime": "2026-06-05T09:21:48.634Z",
+        "name": "2026-06-05.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-06-09.md",
+        "rel": "2026-06-09.md",
+        "size": 519,
+        "mtime": "2026-06-09T07:58:14.883Z",
+        "name": "2026-06-09.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-06-10.md",
+        "rel": "2026-06-10.md",
+        "size": 2381,
+        "mtime": "2026-06-10T01:05:55.839Z",
+        "name": "2026-06-10.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-06-11.md",
+        "rel": "2026-06-11.md",
+        "size": 3427,
+        "mtime": "2026-06-11T09:19:28.277Z",
+        "name": "2026-06-11.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-06-12.md",
+        "rel": "2026-06-12.md",
+        "size": 689,
+        "mtime": "2026-06-12T09:08:24.267Z",
+        "name": "2026-06-12.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-06-15.md",
+        "rel": "2026-06-15.md",
+        "size": 876,
+        "mtime": "2026-06-15T09:24:25.430Z",
+        "name": "2026-06-15.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-06-16.md",
+        "rel": "2026-06-16.md",
+        "size": 700,
+        "mtime": "2026-06-16T09:16:08.876Z",
+        "name": "2026-06-16.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-06-17.md",
+        "rel": "2026-06-17.md",
+        "size": 2492,
+        "mtime": "2026-06-17T09:25:45.904Z",
+        "name": "2026-06-17.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-06-18.md",
+        "rel": "2026-06-18.md",
+        "size": 1713,
+        "mtime": "2026-06-18T09:16:16.223Z",
+        "name": "2026-06-18.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-06-26.md",
+        "rel": "2026-06-26.md",
+        "size": 485,
+        "mtime": "2026-06-26T08:58:21.644Z",
+        "name": "2026-06-26.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\MEMORY.md",
+        "rel": "MEMORY.md",
+        "size": 6395,
+        "mtime": "2026-06-26T09:00:31.842Z",
+        "name": "MEMORY.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\tmp\\inspect_recent.js",
+        "rel": "inspect_recent.js",
+        "size": 1238,
+        "mtime": "2026-05-28T09:08:37.575Z",
+        "name": "inspect_recent.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\_patrol_analysis.js",
+        "rel": "_patrol_analysis.js",
+        "size": 3850,
+        "mtime": "2026-06-05T09:06:38.757Z",
+        "name": "_patrol_analysis.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\_patrol_inspect.js",
+        "rel": "_patrol_inspect.js",
+        "size": 1267,
+        "mtime": "2026-06-05T09:01:58.953Z",
+        "name": "_patrol_inspect.js"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\active_tools\\tool_caller.py",
+        "rel": "tool_caller.py",
+        "size": 13714,
+        "mtime": "2026-05-17T17:47:09.895Z",
+        "name": "tool_caller.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\active_tools\\tool_decision.py",
+        "rel": "tool_decision.py",
+        "size": 12420,
+        "mtime": "2026-05-17T17:47:09.897Z",
+        "name": "tool_decision.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\active_tools\\tool_registry.py",
+        "rel": "tool_registry.py",
+        "size": 13582,
+        "mtime": "2026-05-17T17:47:09.897Z",
+        "name": "tool_registry.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\active_tools\\__init__.py",
+        "rel": "__init__.py",
+        "size": 972,
+        "mtime": "2026-05-17T17:47:09.897Z",
+        "name": "__init__.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\agents\\base_agent.py",
+        "rel": "base_agent.py",
+        "size": 3496,
+        "mtime": "2026-05-17T17:47:09.900Z",
+        "name": "base_agent.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\agents\\challenger.py",
+        "rel": "challenger.py",
+        "size": 4277,
+        "mtime": "2026-05-17T17:47:09.900Z",
+        "name": "challenger.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\agents\\checker.py",
+        "rel": "checker.py",
+        "size": 4012,
+        "mtime": "2026-05-17T17:52:53.305Z",
+        "name": "checker.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\agents\\executor.py",
+        "rel": "executor.py",
+        "size": 7924,
+        "mtime": "2026-05-17T17:47:09.901Z",
+        "name": "executor.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\agents\\orchestrator.py",
+        "rel": "orchestrator.py",
+        "size": 9258,
+        "mtime": "2026-05-17T17:52:53.305Z",
+        "name": "orchestrator.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\agents\\__init__.py",
+        "rel": "__init__.py",
+        "size": 418,
+        "mtime": "2026-05-17T17:47:09.903Z",
+        "name": "__init__.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\append_round5_v4.py",
+        "rel": "append_round5_v4.py",
+        "size": 2951,
+        "mtime": "2026-05-24T04:10:38.262Z",
+        "name": "append_round5_v4.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\domain\\entities\\events.py",
+        "rel": "events.py",
+        "size": 7704,
+        "mtime": "2026-05-27T10:09:44.162Z",
+        "name": "events.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\domain\\entities\\__init__.py",
+        "rel": "__init__.py",
+        "size": 0,
+        "mtime": "2026-05-27T10:07:38.676Z",
+        "name": "__init__.py"
+      }
+    ],
+    "sample": [
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\domain\\__init__.py",
+        "rel": "__init__.py",
+        "size": 0,
+        "mtime": "2026-05-27T10:07:38.676Z",
+        "name": "__init__.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\infra\\event_bus.py",
+        "rel": "event_bus.py",
+        "size": 8998,
+        "mtime": "2026-05-27T10:16:38.512Z",
+        "name": "event_bus.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\infra\\__init__.py",
+        "rel": "__init__.py",
+        "size": 0,
+        "mtime": "2026-05-27T10:07:38.676Z",
+        "name": "__init__.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\meta_cognition_service.py",
+        "rel": "meta_cognition_service.py",
+        "size": 19971,
+        "mtime": "2026-05-27T09:26:43.911Z",
+        "name": "meta_cognition_service.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\autonomous_engine\\action_loop.py",
+        "rel": "action_loop.py",
+        "size": 7595,
+        "mtime": "2026-05-27T10:06:58.084Z",
+        "name": "action_loop.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\autonomous_engine\\audit_log.py",
+        "rel": "audit_log.py",
+        "size": 7168,
+        "mtime": "2026-05-27T09:50:29.447Z",
+        "name": "audit_log.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\autonomous_engine\\entities.py",
+        "rel": "entities.py",
+        "size": 4167,
+        "mtime": "2026-05-27T09:15:44.991Z",
+        "name": "entities.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\autonomous_engine\\idle_detector.py",
+        "rel": "idle_detector.py",
+        "size": 2776,
+        "mtime": "2026-05-27T09:18:08.597Z",
+        "name": "idle_detector.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\autonomous_engine\\plan_tree.py",
+        "rel": "plan_tree.py",
+        "size": 10849,
+        "mtime": "2026-05-27T09:49:26.558Z",
+        "name": "plan_tree.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\autonomous_engine\\safety_layer.py",
+        "rel": "safety_layer.py",
+        "size": 11880,
+        "mtime": "2026-05-27T10:13:45.822Z",
+        "name": "safety_layer.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\autonomous_engine\\__init__.py",
+        "rel": "__init__.py",
+        "size": 1505,
+        "mtime": "2026-05-27T10:07:17.535Z",
+        "name": "__init__.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\B3_REANALYSIS_DISTILLATION_FIRST.md",
+        "rel": "B3_REANALYSIS_DISTILLATION_FIRST.md",
+        "size": 36382,
+        "mtime": "2026-05-22T14:27:35.978Z",
+        "name": "B3_REANALYSIS_DISTILLATION_FIRST.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\B3_SERVICE_SPLIT_DESIGN.md",
+        "rel": "B3_SERVICE_SPLIT_DESIGN.md",
+        "size": 20513,
+        "mtime": "2026-05-22T10:07:05.567Z",
+        "name": "B3_SERVICE_SPLIT_DESIGN.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\data_quality_service.py",
+        "rel": "data_quality_service.py",
+        "size": 26271,
+        "mtime": "2026-05-27T04:59:21.708Z",
+        "name": "data_quality_service.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\distillation_service.py",
+        "rel": "distillation_service.py",
+        "size": 14891,
+        "mtime": "2026-05-26T04:48:27.207Z",
+        "name": "distillation_service.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\feedback_service.py",
+        "rel": "feedback_service.py",
+        "size": 30985,
+        "mtime": "2026-05-27T11:06:15.497Z",
+        "name": "feedback_service.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\knowledge_extraction_service.py",
+        "rel": "knowledge_extraction_service.py",
+        "size": 13870,
+        "mtime": "2026-05-27T06:04:42.220Z",
+        "name": "knowledge_extraction_service.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\memory_conflict_service.py",
+        "rel": "memory_conflict_service.py",
+        "size": 21237,
+        "mtime": "2026-05-27T05:58:28.116Z",
+        "name": "memory_conflict_service.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\memory_service.py",
+        "rel": "memory_service.py",
+        "size": 14195,
+        "mtime": "2026-05-27T05:48:22.680Z",
+        "name": "memory_service.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\memory_version_service.py",
+        "rel": "memory_version_service.py",
+        "size": 17781,
+        "mtime": "2026-05-27T06:00:48.217Z",
+        "name": "memory_version_service.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\MODEL_ROUTER_SERVICE_DESIGN.md",
+        "rel": "MODEL_ROUTER_SERVICE_DESIGN.md",
+        "size": 54337,
+        "mtime": "2026-05-22T15:36:29.509Z",
+        "name": "MODEL_ROUTER_SERVICE_DESIGN.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\monitor_service.py",
+        "rel": "monitor_service.py",
+        "size": 6158,
+        "mtime": "2026-05-24T03:42:10.295Z",
+        "name": "monitor_service.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\multi_agent_service.py",
+        "rel": "multi_agent_service.py",
+        "size": 2098,
+        "mtime": "2026-05-24T03:47:53.427Z",
+        "name": "multi_agent_service.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\overview.md",
+        "rel": "overview.md",
+        "size": 2013,
+        "mtime": "2026-05-22T10:08:52.434Z",
+        "name": "overview.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\policy_sync_service.py",
+        "rel": "policy_sync_service.py",
+        "size": 24542,
+        "mtime": "2026-05-27T11:06:43.384Z",
+        "name": "policy_sync_service.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\process_service.py",
+        "rel": "process_service.py",
+        "size": 4013,
+        "mtime": "2026-05-24T03:42:49.890Z",
+        "name": "process_service.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\state_manager.py",
+        "rel": "state_manager.py",
+        "size": 5415,
+        "mtime": "2026-05-24T03:41:39.412Z",
+        "name": "state_manager.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\tool_call_service.py",
+        "rel": "tool_call_service.py",
+        "size": 3493,
+        "mtime": "2026-05-24T03:42:30.363Z",
+        "name": "tool_call_service.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\services\\__init__.py",
+        "rel": "__init__.py",
+        "size": 2176,
+        "mtime": "2026-05-27T06:50:11.006Z",
+        "name": "__init__.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\service_container.py",
+        "rel": "service_container.py",
+        "size": 14937,
+        "mtime": "2026-05-27T11:06:55.417Z",
+        "name": "service_container.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\core\\__init__.py",
+        "rel": "__init__.py",
+        "size": 102,
+        "mtime": "2026-05-24T03:45:08.728Z",
+        "name": "__init__.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\model_router\\admin.py",
+        "rel": "admin.py",
+        "size": 1160,
+        "mtime": "2026-05-23T16:46:50.149Z",
+        "name": "admin.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\model_router\\apps.py",
+        "rel": "apps.py",
+        "size": 465,
+        "mtime": "2026-05-23T16:46:04.367Z",
+        "name": "apps.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\model_router\\bootstrap.py",
+        "rel": "bootstrap.py",
+        "size": 3248,
+        "mtime": "2026-05-23T16:47:11.451Z",
+        "name": "bootstrap.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\model_router\\models.py",
+        "rel": "models.py",
+        "size": 3901,
+        "mtime": "2026-05-23T16:46:04.367Z",
+        "name": "models.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\model_router\\serializers.py",
+        "rel": "serializers.py",
+        "size": 1847,
+        "mtime": "2026-05-23T16:46:50.208Z",
+        "name": "serializers.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\model_router\\urls.py",
+        "rel": "urls.py",
+        "size": 536,
+        "mtime": "2026-05-23T16:46:50.213Z",
+        "name": "urls.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\model_router\\views.py",
+        "rel": "views.py",
+        "size": 6539,
+        "mtime": "2026-05-23T16:46:50.213Z",
+        "name": "views.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\model_router\\__init__.py",
+        "rel": "__init__.py",
+        "size": 164,
+        "mtime": "2026-05-23T16:46:04.367Z",
+        "name": "__init__.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\apps\\__init__.py",
+        "rel": "__init__.py",
+        "size": 0,
+        "mtime": "2026-05-24T03:45:08.728Z",
+        "name": "__init__.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\ARCHITECTURE_HANDOFF.md",
+        "rel": "ARCHITECTURE_HANDOFF.md",
+        "size": 177042,
+        "mtime": "2026-05-22T10:46:13.574Z",
+        "name": "ARCHITECTURE_HANDOFF.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\B1_HANDOFF_SUMMARY.md",
+        "rel": "B1_HANDOFF_SUMMARY.md",
+        "size": 7782,
+        "mtime": "2026-05-22T09:35:27.026Z",
+        "name": "B1_HANDOFF_SUMMARY.md"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\blind_spot\\assumption_checker.py",
+        "rel": "assumption_checker.py",
+        "size": 5488,
+        "mtime": "2026-05-17T17:47:09.906Z",
+        "name": "assumption_checker.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\blind_spot\\consistency_checker.py",
+        "rel": "consistency_checker.py",
+        "size": 11595,
+        "mtime": "2026-05-17T17:47:09.906Z",
+        "name": "consistency_checker.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\blind_spot\\detector.py",
+        "rel": "detector.py",
+        "size": 14155,
+        "mtime": "2026-05-17T18:21:14.923Z",
+        "name": "detector.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\blind_spot\\__init__.py",
+        "rel": "__init__.py",
+        "size": 417,
+        "mtime": "2026-05-17T17:47:09.906Z",
+        "name": "__init__.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\clean_non_gbk_chars.py",
+        "rel": "clean_non_gbk_chars.py",
+        "size": 1242,
+        "mtime": "2026-05-17T18:21:14.913Z",
+        "name": "clean_non_gbk_chars.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\COLLAB_STATE.json",
+        "rel": "COLLAB_STATE.json",
+        "size": 18921,
+        "mtime": "2026-06-09T07:57:52.716Z",
+        "name": "COLLAB_STATE.json"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\components\\degradation_engine.py",
+        "rel": "degradation_engine.py",
+        "size": 6932,
+        "mtime": "2026-05-23T15:14:12.801Z",
+        "name": "degradation_engine.py"
+      },
+      {
+        "path": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\components\\intent_classifier.py",
+        "rel": "intent_classifier.py",
+        "size": 9602,
+        "mtime": "2026-05-23T15:06:48.931Z",
+        "name": "intent_classifier.py"
+      }
+    ],
+    "memory": {
+      "memPath": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\MEMORY.md",
+      "mem": "# MEMORY.md — 长期记忆\n\n> 巡检 (2026-06-26 #31): 169 文件 (排除 __pycache__+rlhf_data+.workbuddy+.git+node_modules+__pypackages__+rlhf_data_test), 今日 0 代码变更, COLLAB_STATE ✅ (06-09T15:57, 17天前), 6篇旧日记待归档\n\n## 项目概述\n\n- 项目：主动式元认知AI系统（MetaCognitionAI）\n- 路径：C:\\\\Users\\\\1\\\\WorkBuddy\\\\active_meta_cognition\n- 核心理念：AI系统具备自指能力、工具调用能力、主动元认知监控\n- 架构：B3 V2 — 5 Service 蒸馏链路架构\n\n## 开发环境\n\n- Windows + Cursor，AMD 890M GPU (20GB VRAM)\n- Python 3.12.10 + Node 24.15.0\n- Ollama + Qwen2.5-7B 本地推理\n- 文件 I/O: Node.js fs + UTF-8 (避免 PowerShell GBK 乱码)\n\n## 代码模块结构\n\n| 模块 | 用途 |\n|------|------|\n| agents/ | 五代理协作(base_agent/challenger/checker/executor/orchestrator) |\n| active_tools/ | 工具注册与决策(tool_caller/tool_decision/tool_registry) |\n| components/ | 系统组件层 |\n| domain/ | 领域实体(20个模块) |\n| infra/ | 基础设施层 |\n| rlhf/ | RLHF强化对齐模块 |\n| blind_spot/ | 盲点检测 |\n| self_reference/ | 自指能力模块 |\n| drift/ | 漂移检测 |\n| distillation/ | 知识蒸馏模块 |\n| apps/core/services/ | B3 V2 5 Service详细设计文档 |\n| llm/ | LLM集成层 |\n| ensemble/ | 模型集成 |\n\n## B3 V2 架构 (设计阶段 100% 完成)\n\n5个Service详细设计全部完成 (~5,900行设计文档):\n\n1. ModelRouterService - 三层路由(意图->资源->降级), Phase 1-5全实现, 108/108测试全绿\n2. DataQualityService - 行为捕获+信息熵筛选+BadCase分类 (9节, 1120行)\n3. DistillationService - 三目标函数蒸馏+QLoRA+VRAM协商 (10节+2附录, ~850行)\n4. PolicySyncService - 量化+LoRA适配+双版本管理+热替换 (9节, ~700行)\n5. FeedbackService - 三回路反馈+闭环协调+Graceful Degradation (12节, ~900行)\n\n## 记忆层统一抽象 (5/27 完成)\n\n4个新Service，142/142全量回归PASS，完成率从60%→87%：\n\n1. **MemoryService** (~300行, 34测试) — 统一入口，聚合衰减/存储/校验/持久化\n2. **MemoryConflictService** (~430行, 41测试) — EMNLP 三类冲突 + DWC-MAD 置信度加权\n3. **MemoryVersionService** (~380行, 40测试) — snapshot/rollback/branch/merge\n4. **KnowledgeExtractionService** (~300行, 27测试) — BadCase→三元组知识图谱 MVP\n\n## §22 事件总线设计 (5/27 完成)\n\n- 设计文件: `design_022_event_bus.md` (~500行)\n- 审计33个隐式通信点 → 12个核心 topic + 通配符订阅 + 中间件链\n- 5 Phase 渐进迁移，纯 Python（零依赖），同步优先，向后兼容\n- 与 §21 双向集成，事件总线是最长关键路径\n\n## 已完成里程碑\n\n- Phase 1-4 基础架构(agents+tools+components+domain)\n- RLHF v2 七项改造(BT+PPO+维度交互, 8/8测试)\n- 自指映射 f:S->S 形式化验证(14维紧致集, 5/5 PASS)\n- Layer 1-3 三层防御体系\n- 信息熵筛选原型(4种策略, 5/5测试)\n- RLHF->蒸馏 Bad Case导出\n- A3 蒸馏训练 v3 Phase 1-3(KL -37.2%, 中文PPL -3.1%)\n- B3 V2 5 Service 详细设计全部完成(100%)\n- ModelRouterService Phase 1-5 全量实现+108/108测试全绿\n- B3 V2 全部 5 Service 实现+187/187测试全绿(5/26)\n- 记忆层4个Service全部实现+142/142测试全绿(5/27)\n- H1 错误隔离加固+333/333全量回归 PASS(5/27)\n- §22 事件总线设计 v1.0-draft 完成(5/27)\n\n## 进行中\n\n- v4 蒸馏训练 Phase 2-3 完成(4/22样本top-20%, Loss=6.53, KL=7.31, 模型已保存)\n- v4.1 蒸馏训练 Phase 2 失败(DirectML→CPU回退后未完成, 需重新运行)\n- §22 事件总线 Phase 0 实现(infra/event_bus.py)待启动\n- 记忆层完成度87%(13/15), 剩余2项P3远期\n\n## 双会话协作模式\n\n| 会话ID | 职责 | 状态 |\n|--------|------|------|\n| 2513bc85 | AI系统代码实现 | ACTIVE |\n| 2026-05-20-task-5 | 架构设计+团队能力提升 | ACTIVE |\n\n- 握手协议: COLLAB_STATE.json\n- 共享层: 腾讯文档 LpoXmiLedEBK + 文件系统 + MEMORY.md\n\n## 腾讯文档资源\n\n- 对话记录: LpoXmiLedEBK (Word文档, version >=360)\n- 架构手册: LfmqltpNrXeZ\n- B3 V2深度解读: LPfIRhesDCpR\n- 蒸馏方法论文档: LESInuzkGvsB\n\n## 对话归档\n\n- 对话记录: .workbuddy/memory/conversations/YYYY-MM-DD.md (5/20-5/24完整覆盖, 44轮实际产出)\n- 今日日记: .workbuddy/memory/YYYY-MM-DD.md\n\n## 自动化任务\n\n| 任务 | 频率 | 状态 |\n|------|------|------|\n| 腾讯文档自动同步 | 每小时 | ACTIVE |\n| 对话内容自动保存 | 每2h | ACTIVE |\n| 工作产出自动持久化 | 每日17:00 | ACTIVE |\n\n---\n*创建于 2026-05-24 持久化巡检*\n## 文件索引（2026-06-05 巡检更新）\n\n### 项目规模\n- 总文件数（全递归，排除6缓存+.pytest_cache）: 169 (2026-06-26 #31)\n- Python 文件: 141\n- 测试文件: 31\n- B3 V2 Service 实现: apps/core/services/ (13个.py) + apps/core/ (2个.py)\n- 运行时数据: rlhf_data/ (建议定期清理)\n\n### B3 V2 实现文件（5/27 新增 4 个记忆层 Service + DI + 测试）\n| 文件 | 大小 | 测试 | 用途 |\n|------|------|------|------|\n| data_quality_service.py | 18.0KB | 32/32 | 数据质量服务（熵筛选+BadCase分类） |\n| distillation_service.py | 14.5KB | 29/29 | 蒸馏训练全生命周期管理 |\n| policy_sync_service.py | 23.1KB | 40/40 | 策略同步+蒸馏回注+收敛检测+版本管理 |\n| feedback_service.py | 28.9KB | 45/45 | 反馈聚合+维度追踪+质量评估+BadCase导出 |\n| meta_cognition_service.py | 9.8KB | — | 元认知主服务（修复惰性策略同步） |\n| memory_service.py | ~14.2KB | 34/34 | 记忆统一入口（5/27新增） |\n| memory_conflict_service.py | ~21.2KB | 41/41 | 冲突消解（5/27新增） |\n| memory_version_service.py | ~17.8KB | 40/40 | 版本控制（5/27新增） |\n| knowledge_extraction_service.py | ~13.9KB | 27/27 | 知识图谱（5/27新增） |\n| service_container.py | ~13.9KB | 31/31 | DI容器（5/27新增） |\n| __init__.py | 2.1KB | — | Services 层导出（5/27更新） |\n| test_data_quality_service.py | 13.8KB | — | — |\n| test_distillation_service.py | 13.0KB | — | — |\n| test_policy_sync_service.py | 17.1KB | — | — |\n| test_feedback_service.py | 18.8KB | — | — |\n| test_error_isolation.py | — | 35/35 | H1错误隔离测试（5/27新增） |\n\n### 全量回归：333/333 PASS\n- 187 (B3 V2) + 142 (记忆层) + 35 (错误隔离) - 1 (既有无关) = 333\n",
+      "todayPath": "C:\\Users\\1\\WorkBuddy\\active_meta_cognition\\.workbuddy\\memory\\2026-06-29.md",
+      "todayContent": null
+    },
+    "fileList": [
+      "CACHEDIR.TAG",
+      "README.md",
+      "lastfailed",
+      "nodeids",
+      "memory.md",
+      "patrol_14.js",
+      "patrol_2026-06-17.js",
+      "patrol_data_2026-06-17.json",
+      "memory.md",
+      "memory.md",
+      "2026-05-22.md",
+      "2026-05-23.md",
+      "2026-05-24.md",
+      "2026-05-25.md",
+      "2026-05-26.md",
+      "2026-05-27.md",
+      "2026-05-28.md",
+      "2026-05-29.md",
+      "2026-05-30.md",
+      "2026-05-31.md",
+      "2026-06-02.md",
+      "2026-06-03.md",
+      "2026-06-04.md",
+      "2026-06-05.md",
+      "2026-06-09.md",
+      "2026-06-10.md",
+      "2026-06-11.md",
+      "2026-06-12.md",
+      "2026-06-15.md",
+      "2026-06-16.md",
+      "2026-06-17.md",
+      "2026-06-18.md",
+      "2026-06-26.md",
+      "MEMORY.md",
+      "inspect_recent.js",
+      "_patrol_analysis.js",
+      "_patrol_inspect.js",
+      "tool_caller.py",
+      "tool_decision.py",
+      "tool_registry.py",
+      "__init__.py",
+      "base_agent.py",
+      "challenger.py",
+      "checker.py",
+      "executor.py",
+      "orchestrator.py",
+      "__init__.py",
+      "append_round5_v4.py",
+      "events.py",
+      "__init__.py",
+      "__init__.py",
+      "event_bus.py",
+      "__init__.py",
+      "meta_cognition_service.py",
+      "action_loop.py",
+      "audit_log.py",
+      "entities.py",
+      "idle_detector.py",
+      "plan_tree.py",
+      "safety_layer.py",
+      "__init__.py",
+      "B3_REANALYSIS_DISTILLATION_FIRST.md",
+      "B3_SERVICE_SPLIT_DESIGN.md",
+      "data_quality_service.py",
+      "distillation_service.py",
+      "feedback_service.py",
+      "knowledge_extraction_service.py",
+      "memory_conflict_service.py",
+      "memory_service.py",
+      "memory_version_service.py",
+      "MODEL_ROUTER_SERVICE_DESIGN.md",
+      "monitor_service.py",
+      "multi_agent_service.py",
+      "overview.md",
+      "policy_sync_service.py",
+      "process_service.py",
+      "state_manager.py",
+      "tool_call_service.py",
+      "__init__.py",
+      "service_container.py",
+      "__init__.py",
+      "admin.py",
+      "apps.py",
+      "bootstrap.py",
+      "models.py",
+      "serializers.py",
+      "urls.py",
+      "views.py",
+      "__init__.py",
+      "__init__.py",
+      "ARCHITECTURE_HANDOFF.md",
+      "B1_HANDOFF_SUMMARY.md",
+      "assumption_checker.py",
+      "consistency_checker.py",
+      "detector.py",
+      "__init__.py",
+      "clean_non_gbk_chars.py",
+      "COLLAB_STATE.json",
+      "degradation_engine.py",
+      "intent_classifier.py",
+      "model_lifecycle.py",
+      "resource_allocator.py",
+      "route_reflector.py",
+      "__init__.py",
+      "config.py",
+      "design_022_event_bus.md",
+      "bad_cases_export.json",
+      "entropy_filter.py",
+      "feedback_bridge.py",
+      "test_entropy_filter.py",
+      "__init__.py",
+      "B3_V2_DEEP_READING.md",
+      "模型能力搬运方法谱系与第一性原理.md",
+      "agent_task.py",
+      "alert_level.py",
+      "degradation_plan.py",
+      "feedback.py",
+      "model_instance.py",
+      "model_state.py",
+      "model_type.py",
+      "monitor_result.py",
+      "policy_state.py",
+      "policy_sync_result.py",
+      "process_result.py",
+      "route_request.py",
+      "route_result.py",
+      "route_stats.py",
+      "task_intent.py",
+      "task_type.py",
+      "tool_call_result.py",
+      "vram_water_level.py",
+      "__init__.py",
+      "__init__.py",
+      "anchor.py",
+      "memory.json",
+      "tracker.py",
+      "__init__.py",
+      "fix_bullet_point.py",
+      "fix_rlhf_duplicate.py",
+      "fix_rlhf_init.py",
+      "fix_textiowrapper.py",
+      "GUARDRAILS.md",
+      "priority_queue.py",
+      "vram_monitor.py",
+      "vram_monitor_dml.py",
+      "__init__.py",
+      "inspect_conversations.js",
+      "integrity_report.json",
+      "layer12_health_report.json",
+      "ollama_adapter.py",
+      "__init__.py",
+      "main.py",
+      "model_router_service.py",
+      "MODEL_ROUTER_SERVICE_HANDOFF.md",
+      "output.txt",
+      "overview.md",
+      "persistence_fingerprints.json",
+      "PROJECT_SUMMARY.md",
+      "remove_all_emojis.py",
+      "trainer.py",
+      "trainer_v2.py",
+      "__init__.py",
+      "bt_params.json",
+      "comparison_cmp_20260522_164103_0.json",
+      "comparison_cmp_20260522_164103_1.json",
+      "comparison_cmp_20260522_164143_2.json",
+      "comparison_cmp_20260522_164143_3.json",
+      "comparison_cmp_20260524_114723_4.json",
+      "comparison_cmp_20260524_114723_5.json",
+      "comparison_cmp_20260524_114808_6.json",
+      "comparison_cmp_20260524_114809_7.json",
+      "comparison_cmp_20260524_120113_8.json",
+      "comparison_cmp_20260524_120113_9.json",
+      "comparison_cmp_20260524_120233_10.json",
+      "comparison_cmp_20260524_120233_11.json",
+      "comparison_cmp_20260526_170357_12.json",
+      "comparison_cmp_20260526_170357_13.json",
+      "comparison_cmp_20260527_120722_14.json",
+      "comparison_cmp_20260527_120722_15.json",
+      "comparison_cmp_20260527_154920_16.json",
+      "comparison_cmp_20260527_154921_17.json",
+      "comparison_cmp_20260527_154951_18.json",
+      "comparison_cmp_20260527_154951_19.json",
+      "comparison_cmp_20260527_172846_20.json",
+      "comparison_cmp_20260527_172846_21.json",
+      "comparison_cmp_20260527_175613_22.json",
+      "comparison_cmp_20260527_175613_23.json",
+      "comparison_cmp_20260527_181853_24.json",
+      "comparison_cmp_20260527_181853_25.json",
+      "feedback_fb_20260518_013359_0.json",
+      "feedback_fb_20260518_013359_1.json",
+      "feedback_fb_20260518_013942_2.json",
+      "feedback_fb_20260518_013942_3.json",
+      "feedback_fb_20260518_015156_4.json",
+      "feedback_fb_20260518_015316_5.json",
+      "feedback_fb_20260518_015316_6.json",
+      "feedback_fb_20260518_015853_7.json",
+      "feedback_fb_20260518_015853_8.json",
+      "feedback_fb_20260518_021244_10.json",
+      "feedback_fb_20260518_021244_11.json",
+      "feedback_fb_20260518_021244_12.json",
+      "feedback_fb_20260518_021244_13.json",
+      "feedback_fb_20260518_021244_14.json",
+      "feedback_fb_20260518_021244_9.json",
+      "feedback_fb_20260518_021255_15.json",
+      "feedback_fb_20260518_021255_16.json",
+      "feedback_fb_20260518_021309_17.json",
+      "feedback_fb_20260518_021309_18.json",
+      "feedback_fb_20260518_022146_19.json",
+      "feedback_fb_20260518_022146_20.json",
+      "feedback_fb_20260518_022146_21.json",
+      "feedback_fb_20260518_022146_22.json",
+      "feedback_fb_20260518_022146_23.json",
+      "feedback_fb_20260518_022146_24.json",
+      "feedback_fb_20260518_022205_25.json",
+      "feedback_fb_20260518_022205_26.json",
+      "feedback_fb_20260518_022205_27.json",
+      "feedback_fb_20260518_022205_28.json",
+      "feedback_fb_20260518_022205_29.json",
+      "feedback_fb_20260518_022205_30.json",
+      "feedback_fb_20260518_022302_31.json",
+      "feedback_fb_20260518_022302_32.json",
+      "feedback_fb_20260518_022302_33.json",
+      "feedback_fb_20260518_022302_34.json",
+      "feedback_fb_20260518_022302_35.json",
+      "feedback_fb_20260518_022302_36.json",
+      "feedback_fb_20260518_022323_37.json",
+      "feedback_fb_20260518_022323_38.json",
+      "feedback_fb_20260518_022323_39.json",
+      "feedback_fb_20260518_022323_40.json",
+      "feedback_fb_20260518_022323_41.json",
+      "feedback_fb_20260518_022323_42.json",
+      "feedback_fb_20260518_022406_43.json",
+      "feedback_fb_20260518_022406_44.json",
+      "feedback_fb_20260518_022406_45.json",
+      "feedback_fb_20260518_022406_46.json",
+      "feedback_fb_20260518_022406_47.json",
+      "feedback_fb_20260518_022406_48.json",
+      "feedback_fb_20260518_025309_49.json",
+      "feedback_fb_20260518_025309_50.json",
+      "feedback_fb_20260518_025432_51.json",
+      "feedback_fb_20260518_025432_52.json",
+      "feedback_fb_20260518_025559_53.json",
+      "feedback_fb_20260520_155641_54.json",
+      "feedback_fb_20260520_155641_55.json",
+      "feedback_fb_20260520_155641_56.json",
+      "feedback_fb_20260520_155641_57.json",
+      "feedback_fb_20260520_155705_58.json",
+      "feedback_fb_20260520_155705_59.json",
+      "feedback_fb_20260520_155705_60.json",
+      "feedback_fb_20260520_155705_61.json",
+      "feedback_fb_20260522_164103_62.json",
+      "feedback_fb_20260522_164143_63.json",
+      "feedback_fb_20260524_114723_64.json",
+      "feedback_fb_20260524_114723_65.json",
+      "feedback_fb_20260524_114808_66.json",
+      "feedback_fb_20260524_114809_67.json",
+      "feedback_fb_20260524_120113_68.json",
+      "feedback_fb_20260524_120113_69.json",
+      "feedback_fb_20260524_120233_70.json",
+      "feedback_fb_20260524_120233_71.json",
+      "feedback_fb_20260526_170357_72.json",
+      "feedback_fb_20260526_170357_73.json",
+      "feedback_fb_20260527_120722_74.json",
+      "feedback_fb_20260527_120722_75.json",
+      "feedback_fb_20260527_154920_76.json",
+      "feedback_fb_20260527_154921_77.json",
+      "feedback_fb_20260527_154951_78.json",
+      "feedback_fb_20260527_154951_79.json",
+      "feedback_fb_20260527_172846_80.json",
+      "feedback_fb_20260527_172846_81.json",
+      "feedback_fb_20260527_175613_82.json",
+      "feedback_fb_20260527_175613_83.json",
+      "feedback_fb_20260527_181853_84.json",
+      "feedback_fb_20260527_181853_85.json",
+      "policy_state.json",
+      "policy_update_1.json",
+      "policy_update_10.json",
+      "policy_update_11.json",
+      "policy_update_12.json",
+      "policy_update_13.json",
+      "policy_update_14.json",
+      "policy_update_15.json",
+      "policy_update_16.json",
+      "policy_update_17.json",
+      "policy_update_18.json",
+      "policy_update_19.json",
+      "policy_update_2.json",
+      "policy_update_20.json",
+      "policy_update_21.json",
+      "policy_update_22.json",
+      "policy_update_23.json",
+      "policy_update_24.json",
+      "policy_update_25.json",
+      "policy_update_26.json",
+      "policy_update_27.json",
+      "policy_update_28.json",
+      "policy_update_29.json",
+      "policy_update_3.json",
+      "policy_update_30.json",
+      "policy_update_31.json",
+      "policy_update_32.json",
+      "policy_update_33.json",
+      "policy_update_34.json",
+      "policy_update_35.json",
+      "policy_update_36.json",
+      "policy_update_37.json",
+      "policy_update_38.json",
+      "policy_update_39.json",
+      "policy_update_4.json",
+      "policy_update_40.json",
+      "policy_update_41.json",
+      "policy_update_42.json",
+      "policy_update_43.json",
+      "policy_update_44.json",
+      "policy_update_45.json",
+      "policy_update_46.json",
+      "policy_update_47.json",
+      "policy_update_48.json",
+      "policy_update_49.json",
+      "policy_update_5.json",
+      "policy_update_50.json",
+      "policy_update_51.json",
+      "policy_update_52.json",
+      "policy_update_53.json",
+      "policy_update_54.json",
+      "policy_update_55.json",
+      "policy_update_56.json",
+      "policy_update_57.json",
+      "policy_update_58.json",
+      "policy_update_59.json",
+      "policy_update_6.json",
+      "policy_update_60.json",
+      "policy_update_61.json",
+      "policy_update_62.json",
+      "policy_update_63.json",
+      "policy_update_64.json",
+      "policy_update_65.json",
+      "policy_update_66.json",
+      "policy_update_67.json",
+      "policy_update_68.json",
+      "policy_update_69.json",
+      "policy_update_7.json",
+      "policy_update_70.json",
+      "policy_update_71.json",
+      "policy_update_72.json",
+      "policy_update_73.json",
+      "policy_update_74.json",
+      "policy_update_75.json",
+      "policy_update_76.json",
+      "policy_update_77.json",
+      "policy_update_78.json",
+      "policy_update_79.json",
+      "policy_update_8.json",
+      "policy_update_80.json",
+      "policy_update_81.json",
+      "policy_update_82.json",
+      "policy_update_83.json",
+      "policy_update_84.json",
+      "policy_update_85.json",
+      "policy_update_86.json",
+      "policy_update_87.json",
+      "policy_update_88.json",
+      "policy_update_89.json",
+      "policy_update_9.json",
+      "policy_update_90.json",
+      "policy_update_91.json",
+      "feedback_fb_20260518_014530_0.json",
+      "feedback_fb_20260518_014530_1.json",
+      "integrity_checker.py",
+      "monitor.py",
+      "persistence_guard.py",
+      "__init__.py",
+      "self_reference_verification_result.json",
+      "task5_handoff_record.md",
+      "task5_handoff_record_screenshot.png",
+      "test_autonomous_engine.py",
+      "test_data_quality_service.py",
+      "test_distillation_service.py",
+      "test_error_isolation.py",
+      "test_event_bus.py",
+      "test_event_bus_phase1.py",
+      "test_event_bus_phase2_3.py",
+      "test_feedback_service.py",
+      "test_knowledge_extraction_service.py",
+      "test_memory_conflict_service.py",
+      "test_memory_service.py",
+      "test_memory_version_service.py",
+      "test_policy_sync_service.py",
+      "test_services.py",
+      "test_service_container.py",
+      "test_entities.py",
+      "test_full_integration.py",
+      "test_integration_quick.py",
+      "test_llm_integration.py",
+      "test_llm_ollama.py",
+      "test_llm_simple.py",
+      "test_phase1_entities.py",
+      "test_phase2_infra.py",
+      "test_phase3_components.py",
+      "test_phase4_main_service.py",
+      "test_phase5_integration.py",
+      "test_rlhf_integration.py",
+      "test_rlhf_only.py",
+      "test_rlhf_update.py",
+      "test_rlhf_v2.py",
+      "test_simple.py",
+      "verify_all_phases.py",
+      "verify_self_reference.py",
+      "_patrol_27.js",
+      "_patrol_28_update.js",
+      "_patrol_29.js",
+      "_patrol_walk.js"
+    ]
+  },
+  "C:/Users/1/Desktop/fw 8ii": {
+    "fileCount": 214,
+    "files": [
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.codebuddy\\settings.local.json",
+        "rel": "settings.local.json",
+        "size": 117,
+        "mtime": "2026-05-19T12:46:30.857Z",
+        "name": "settings.local.json"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\automations\\automation-1779194518757\\memory.md",
+        "rel": "memory.md",
+        "size": 14610,
+        "mtime": "2026-06-26T08:59:18.985Z",
+        "name": "memory.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\automations\\automation-1779197196923\\memory.md",
+        "rel": "memory.md",
+        "size": 3162,
+        "mtime": "2026-05-24T05:14:07.844Z",
+        "name": "memory.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\automations\\automation-1779197196923\\run_save_v7.js",
+        "rel": "run_save_v7.js",
+        "size": 3094,
+        "mtime": "2026-05-24T05:13:30.348Z",
+        "name": "run_save_v7.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\automations\\automation-1779197196923\\save_conv.js",
+        "rel": "save_conv.js",
+        "size": 3138,
+        "mtime": "2026-05-24T05:13:55.954Z",
+        "name": "save_conv.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\automations\\automation-1779197196923\\save_round.js",
+        "rel": "save_round.js",
+        "size": 2201,
+        "mtime": "2026-05-22T15:57:17.819Z",
+        "name": "save_round.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\automations\\automation-1779197196923\\save_round6.js",
+        "rel": "save_round6.js",
+        "size": 1698,
+        "mtime": "2026-05-24T03:11:53.330Z",
+        "name": "save_round6.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\automations\\automation-1779438436121\\memory.md",
+        "rel": "memory.md",
+        "size": 8635,
+        "mtime": "2026-05-25T10:19:40.781Z",
+        "name": "memory.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\conv\\2026-05-22.md",
+        "rel": "2026-05-22.md",
+        "size": 4658,
+        "mtime": "2026-05-22T15:57:05.249Z",
+        "name": "2026-05-22.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\conv\\2026-05-23.md",
+        "rel": "2026-05-23.md",
+        "size": 2937,
+        "mtime": "2026-05-23T14:52:57.443Z",
+        "name": "2026-05-23.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\conv\\2026-05-24.md",
+        "rel": "2026-05-24.md",
+        "size": 6252,
+        "mtime": "2026-05-24T05:13:33.892Z",
+        "name": "2026-05-24.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-05-20.md",
+        "rel": "2026-05-20.md",
+        "size": 9966,
+        "mtime": "2026-05-20T09:01:41.062Z",
+        "name": "2026-05-20.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-05-21.md",
+        "rel": "2026-05-21.md",
+        "size": 4576,
+        "mtime": "2026-05-21T11:18:19.901Z",
+        "name": "2026-05-21.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-05-22.md",
+        "rel": "2026-05-22.md",
+        "size": 24839,
+        "mtime": "2026-05-22T16:00:19.174Z",
+        "name": "2026-05-22.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-05-23.md",
+        "rel": "2026-05-23.md",
+        "size": 13922,
+        "mtime": "2026-05-24T03:48:34.874Z",
+        "name": "2026-05-23.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-05-24.md",
+        "rel": "2026-05-24.md",
+        "size": 10821,
+        "mtime": "2026-05-24T14:07:52.949Z",
+        "name": "2026-05-24.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-05-25.md",
+        "rel": "2026-05-25.md",
+        "size": 2502,
+        "mtime": "2026-05-25T11:10:36.144Z",
+        "name": "2026-05-25.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-05-26.md",
+        "rel": "2026-05-26.md",
+        "size": 7360,
+        "mtime": "2026-05-26T11:54:38.648Z",
+        "name": "2026-05-26.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-05-27.md",
+        "rel": "2026-05-27.md",
+        "size": 9125,
+        "mtime": "2026-05-27T10:19:22.953Z",
+        "name": "2026-05-27.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-05-28.md",
+        "rel": "2026-05-28.md",
+        "size": 4780,
+        "mtime": "2026-05-28T09:15:50.876Z",
+        "name": "2026-05-28.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-05-29.md",
+        "rel": "2026-05-29.md",
+        "size": 4950,
+        "mtime": "2026-05-29T09:22:42.284Z",
+        "name": "2026-05-29.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-05-30.md",
+        "rel": "2026-05-30.md",
+        "size": 2418,
+        "mtime": "2026-05-30T09:39:45.911Z",
+        "name": "2026-05-30.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-05-31.md",
+        "rel": "2026-05-31.md",
+        "size": 2178,
+        "mtime": "2026-05-31T13:30:13.708Z",
+        "name": "2026-05-31.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-06-01.md",
+        "rel": "2026-06-01.md",
+        "size": 1076,
+        "mtime": "2026-06-01T00:50:46.439Z",
+        "name": "2026-06-01.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-06-02.md",
+        "rel": "2026-06-02.md",
+        "size": 926,
+        "mtime": "2026-06-02T09:05:40.354Z",
+        "name": "2026-06-02.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-06-03.md",
+        "rel": "2026-06-03.md",
+        "size": 721,
+        "mtime": "2026-06-03T09:20:10.509Z",
+        "name": "2026-06-03.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-06-04.md",
+        "rel": "2026-06-04.md",
+        "size": 789,
+        "mtime": "2026-06-04T09:12:50.903Z",
+        "name": "2026-06-04.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-06-05.md",
+        "rel": "2026-06-05.md",
+        "size": 1296,
+        "mtime": "2026-06-05T11:34:16.361Z",
+        "name": "2026-06-05.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-06-09.md",
+        "rel": "2026-06-09.md",
+        "size": 1036,
+        "mtime": "2026-06-09T07:55:08.830Z",
+        "name": "2026-06-09.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-06-10.md",
+        "rel": "2026-06-10.md",
+        "size": 1862,
+        "mtime": "2026-06-10T01:09:18.637Z",
+        "name": "2026-06-10.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-06-11.md",
+        "rel": "2026-06-11.md",
+        "size": 2886,
+        "mtime": "2026-06-11T09:21:27.781Z",
+        "name": "2026-06-11.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-06-12.md",
+        "rel": "2026-06-12.md",
+        "size": 1159,
+        "mtime": "2026-06-12T09:04:23.655Z",
+        "name": "2026-06-12.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-06-15.md",
+        "rel": "2026-06-15.md",
+        "size": 1440,
+        "mtime": "2026-06-15T09:30:47.051Z",
+        "name": "2026-06-15.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-06-16.md",
+        "rel": "2026-06-16.md",
+        "size": 486,
+        "mtime": "2026-06-16T09:16:08.903Z",
+        "name": "2026-06-16.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-06-17.md",
+        "rel": "2026-06-17.md",
+        "size": 2675,
+        "mtime": "2026-06-17T09:32:03.972Z",
+        "name": "2026-06-17.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-06-18.md",
+        "rel": "2026-06-18.md",
+        "size": 1780,
+        "mtime": "2026-06-18T09:18:29.016Z",
+        "name": "2026-06-18.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-06-23.md",
+        "rel": "2026-06-23.md",
+        "size": 721,
+        "mtime": "2026-06-23T03:06:57.425Z",
+        "name": "2026-06-23.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-06-26.md",
+        "rel": "2026-06-26.md",
+        "size": 626,
+        "mtime": "2026-06-26T08:59:39.311Z",
+        "name": "2026-06-26.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\conversations\\2026-05-20.md",
+        "rel": "2026-05-20.md",
+        "size": 2213,
+        "mtime": "2026-05-20T06:56:52.043Z",
+        "name": "2026-05-20.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\MEMORY.md",
+        "rel": "MEMORY.md",
+        "size": 4801,
+        "mtime": "2026-06-26T09:00:31.850Z",
+        "name": "MEMORY.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\_patrol_28.js",
+        "rel": "_patrol_28.js",
+        "size": 5309,
+        "mtime": "2026-06-16T08:59:58.319Z",
+        "name": "_patrol_28.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\_patrol_28_detail.js",
+        "rel": "_patrol_28_detail.js",
+        "size": 2954,
+        "mtime": "2026-06-16T09:04:26.496Z",
+        "name": "_patrol_28_detail.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\_patrol_28_summary.json",
+        "rel": "_patrol_28_summary.json",
+        "size": 847,
+        "mtime": "2026-06-16T09:01:09.780Z",
+        "name": "_patrol_28_summary.json"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\_patrol_28_summary.txt",
+        "rel": "_patrol_28_summary.txt",
+        "size": 1349,
+        "mtime": "2026-06-16T09:01:09.767Z",
+        "name": "_patrol_28_summary.txt"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\_patrol_29.js",
+        "rel": "_patrol_29.js",
+        "size": 5036,
+        "mtime": "2026-06-17T09:09:21.523Z",
+        "name": "_patrol_29.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\五步迭代深度调研报告_三重压缩闭环_20260512.md",
+        "rel": "五步迭代深度调研报告_三重压缩闭环_20260512.md",
+        "size": 27348,
+        "mtime": "2026-05-12T04:09:30.783Z",
+        "name": "五步迭代深度调研报告_三重压缩闭环_20260512.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\AI模型压缩方案商业分析_增强版_20260501.md",
+        "rel": "AI模型压缩方案商业分析_增强版_20260501.md",
+        "size": 52194,
+        "mtime": "2026-05-01T15:15:05.174Z",
+        "name": "AI模型压缩方案商业分析_增强版_20260501.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\append_round13.js",
+        "rel": "append_round13.js",
+        "size": 3649,
+        "mtime": "2026-05-22T11:11:33.162Z",
+        "name": "append_round13.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\append_round34.js",
+        "rel": "append_round34.js",
+        "size": 2353,
+        "mtime": "2026-05-23T15:57:05.486Z",
+        "name": "append_round34.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\append_round35.js",
+        "rel": "append_round35.js",
+        "size": 2449,
+        "mtime": "2026-05-23T16:41:10.679Z",
+        "name": "append_round35.js"
+      }
+    ],
+    "sample": [
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\architecture_manual_browser.md",
+        "rel": "architecture_manual_browser.md",
+        "size": 20466,
+        "mtime": "2026-05-22T05:17:19.916Z",
+        "name": "architecture_manual_browser.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\architecture_manual_browser.png",
+        "rel": "architecture_manual_browser.png",
+        "size": 121619,
+        "mtime": "2026-05-22T05:17:19.994Z",
+        "name": "architecture_manual_browser.png"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\architecture_manual_raw.mdx",
+        "rel": "architecture_manual_raw.mdx",
+        "size": 5031,
+        "mtime": "2026-05-22T05:13:15.966Z",
+        "name": "architecture_manual_raw.mdx"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\architecture_manual_readable.md",
+        "rel": "architecture_manual_readable.md",
+        "size": 2150,
+        "mtime": "2026-05-22T05:13:40.107Z",
+        "name": "architecture_manual_readable.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\architecture_manual_v2.md",
+        "rel": "architecture_manual_v2.md",
+        "size": 24717,
+        "mtime": "2026-05-22T05:27:05.035Z",
+        "name": "architecture_manual_v2.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\architecture_manual_v2_screenshot.png",
+        "rel": "architecture_manual_v2_screenshot.png",
+        "size": 121619,
+        "mtime": "2026-05-22T05:27:05.116Z",
+        "name": "architecture_manual_v2_screenshot.png"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\architecture_manual_v3.md",
+        "rel": "architecture_manual_v3.md",
+        "size": 20077,
+        "mtime": "2026-05-22T05:30:05.277Z",
+        "name": "architecture_manual_v3.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\architecture_manual_v3_screenshot.png",
+        "rel": "architecture_manual_v3_screenshot.png",
+        "size": 121619,
+        "mtime": "2026-05-22T05:30:05.363Z",
+        "name": "architecture_manual_v3_screenshot.png"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\call_mcporter.js",
+        "rel": "call_mcporter.js",
+        "size": 549,
+        "mtime": "2026-05-21T05:01:51.623Z",
+        "name": "call_mcporter.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\call_mcporter2.js",
+        "rel": "call_mcporter2.js",
+        "size": 482,
+        "mtime": "2026-05-21T05:02:05.645Z",
+        "name": "call_mcporter2.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\call_mcporter3.js",
+        "rel": "call_mcporter3.js",
+        "size": 513,
+        "mtime": "2026-05-21T05:02:13.737Z",
+        "name": "call_mcporter3.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\check_doc_round.js",
+        "rel": "check_doc_round.js",
+        "size": 916,
+        "mtime": "2026-05-22T16:18:00.332Z",
+        "name": "check_doc_round.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\check_new_rounds.js",
+        "rel": "check_new_rounds.js",
+        "size": 776,
+        "mtime": "2026-05-22T16:19:22.737Z",
+        "name": "check_new_rounds.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\check_progress.py",
+        "rel": "check_progress.py",
+        "size": 2857,
+        "mtime": "2026-05-17T18:34:39.138Z",
+        "name": "check_progress.py"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\create_doc.js",
+        "rel": "create_doc.js",
+        "size": 2176,
+        "mtime": "2026-05-21T06:59:55.076Z",
+        "name": "create_doc.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\create_doc2.js",
+        "rel": "create_doc2.js",
+        "size": 1452,
+        "mtime": "2026-05-21T07:00:51.217Z",
+        "name": "create_doc2.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\create_slide.js",
+        "rel": "create_slide.js",
+        "size": 1228,
+        "mtime": "2026-05-21T07:01:22.836Z",
+        "name": "create_slide.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\create_slide2.js",
+        "rel": "create_slide2.js",
+        "size": 2001,
+        "mtime": "2026-05-21T07:01:51.388Z",
+        "name": "create_slide2.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\create_smartcanvas.js",
+        "rel": "create_smartcanvas.js",
+        "size": 8962,
+        "mtime": "2026-05-21T06:55:08.717Z",
+        "name": "create_smartcanvas.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\create_smartcanvas2.js",
+        "rel": "create_smartcanvas2.js",
+        "size": 1697,
+        "mtime": "2026-05-21T06:55:47.051Z",
+        "name": "create_smartcanvas2.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\create_smartcanvas3.js",
+        "rel": "create_smartcanvas3.js",
+        "size": 1378,
+        "mtime": "2026-05-21T06:56:22.744Z",
+        "name": "create_smartcanvas3.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\create_smartcanvas4.js",
+        "rel": "create_smartcanvas4.js",
+        "size": 1440,
+        "mtime": "2026-05-21T06:57:01.435Z",
+        "name": "create_smartcanvas4.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\create_smartcanvas5.js",
+        "rel": "create_smartcanvas5.js",
+        "size": 1270,
+        "mtime": "2026-05-21T06:57:26.039Z",
+        "name": "create_smartcanvas5.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\create_smartcanvas6.js",
+        "rel": "create_smartcanvas6.js",
+        "size": 1645,
+        "mtime": "2026-05-21T06:57:55.323Z",
+        "name": "create_smartcanvas6.js"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\design_021_autonomous_decision_engine.md",
+        "rel": "design_021_autonomous_decision_engine.md",
+        "size": 19933,
+        "mtime": "2026-05-27T05:30:56.983Z",
+        "name": "design_021_autonomous_decision_engine.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\design_022_memory_layer_future.md",
+        "rel": "design_022_memory_layer_future.md",
+        "size": 7090,
+        "mtime": "2026-05-27T06:07:15.380Z",
+        "name": "design_022_memory_layer_future.md"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_train_full.py",
+        "rel": "distill_train_full.py",
+        "size": 14674,
+        "mtime": "2026-05-17T18:34:39.138Z",
+        "name": "distill_train_full.py"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_train_v4.py",
+        "rel": "distill_train_v4.py",
+        "size": 63678,
+        "mtime": "2026-05-29T10:47:19.546Z",
+        "name": "distill_train_v4.py"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4.1_output\\entropy_filter_result.json",
+        "rel": "entropy_filter_result.json",
+        "size": 3140,
+        "mtime": "2026-05-27T03:56:40.537Z",
+        "name": "entropy_filter_result.json"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4.1_phase2.log",
+        "rel": "distill_v4.1_phase2.log",
+        "size": 2949,
+        "mtime": "2026-05-27T03:56:33.682Z",
+        "name": "distill_v4.1_phase2.log"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4.1_phase2_err.log",
+        "rel": "distill_v4.1_phase2_err.log",
+        "size": 1274,
+        "mtime": "2026-05-27T03:56:54.557Z",
+        "name": "distill_v4.1_phase2_err.log"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_ewc.log",
+        "rel": "distill_v4_ewc.log",
+        "size": 5662,
+        "mtime": "2026-05-28T10:33:29.421Z",
+        "name": "distill_v4_ewc.log"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_ewc_rerun.log",
+        "rel": "distill_v4_ewc_rerun.log",
+        "size": 1575,
+        "mtime": "2026-05-29T01:20:22.986Z",
+        "name": "distill_v4_ewc_rerun.log"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_ewc_rerun_err.log",
+        "rel": "distill_v4_ewc_rerun_err.log",
+        "size": 1084,
+        "mtime": "2026-05-28T11:32:08.872Z",
+        "name": "distill_v4_ewc_rerun_err.log"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_ewc_v3.log",
+        "rel": "distill_v4_ewc_v3.log",
+        "size": 1321,
+        "mtime": "2026-05-29T06:28:20.468Z",
+        "name": "distill_v4_ewc_v3.log"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_ewc_v3_err.log",
+        "rel": "distill_v4_ewc_v3_err.log",
+        "size": 1084,
+        "mtime": "2026-05-29T04:37:34.768Z",
+        "name": "distill_v4_ewc_v3_err.log"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_logits\\teacher_probs_0.pt",
+        "rel": "teacher_probs_0.pt",
+        "size": 95417048,
+        "mtime": "2026-05-26T04:07:38.059Z",
+        "name": "teacher_probs_0.pt"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_logits\\teacher_probs_1.pt",
+        "rel": "teacher_probs_1.pt",
+        "size": 66245336,
+        "mtime": "2026-05-26T04:10:37.008Z",
+        "name": "teacher_probs_1.pt"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_logits\\teacher_probs_10.pt",
+        "rel": "teacher_probs_10.pt",
+        "size": 158622429,
+        "mtime": "2026-05-26T05:27:20.798Z",
+        "name": "teacher_probs_10.pt"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_logits\\teacher_probs_11.pt",
+        "rel": "teacher_probs_11.pt",
+        "size": 162876637,
+        "mtime": "2026-05-26T05:37:33.621Z",
+        "name": "teacher_probs_11.pt"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_logits\\teacher_probs_12.pt",
+        "rel": "teacher_probs_12.pt",
+        "size": 153152733,
+        "mtime": "2026-05-26T05:46:47.064Z",
+        "name": "teacher_probs_12.pt"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_logits\\teacher_probs_13.pt",
+        "rel": "teacher_probs_13.pt",
+        "size": 175031517,
+        "mtime": "2026-05-26T05:57:31.495Z",
+        "name": "teacher_probs_13.pt"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_logits\\teacher_probs_14.pt",
+        "rel": "teacher_probs_14.pt",
+        "size": 210280669,
+        "mtime": "2026-05-26T06:09:42.603Z",
+        "name": "teacher_probs_14.pt"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_logits\\teacher_probs_15.pt",
+        "rel": "teacher_probs_15.pt",
+        "size": 192656093,
+        "mtime": "2026-05-26T06:21:14.085Z",
+        "name": "teacher_probs_15.pt"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_logits\\teacher_probs_16.pt",
+        "rel": "teacher_probs_16.pt",
+        "size": 180501213,
+        "mtime": "2026-05-26T06:31:52.755Z",
+        "name": "teacher_probs_16.pt"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_logits\\teacher_probs_17.pt",
+        "rel": "teacher_probs_17.pt",
+        "size": 196302557,
+        "mtime": "2026-05-26T06:43:29.803Z",
+        "name": "teacher_probs_17.pt"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_logits\\teacher_probs_18.pt",
+        "rel": "teacher_probs_18.pt",
+        "size": 155583709,
+        "mtime": "2026-05-26T06:53:38.585Z",
+        "name": "teacher_probs_18.pt"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_logits\\teacher_probs_19.pt",
+        "rel": "teacher_probs_19.pt",
+        "size": 170169565,
+        "mtime": "2026-05-26T07:05:14.109Z",
+        "name": "teacher_probs_19.pt"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_logits\\teacher_probs_2.pt",
+        "rel": "teacher_probs_2.pt",
+        "size": 94201560,
+        "mtime": "2026-05-26T04:17:54.740Z",
+        "name": "teacher_probs_2.pt"
+      },
+      {
+        "path": "C:\\Users\\1\\Desktop\\fw 8ii\\distill_v4_logits\\teacher_probs_20.pt",
+        "rel": "teacher_probs_20.pt",
+        "size": 216965853,
+        "mtime": "2026-05-26T07:19:51.325Z",
+        "name": "teacher_probs_20.pt"
+      }
+    ],
+    "memory": {
+      "memPath": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\MEMORY.md",
+      "mem": "# MEMORY.md - 长期记忆\n\n> 巡检 (2026-06-26 #31): 133 文件 (排除 node_modules+.workbuddy+.codebuddy+distill_v4_logits+distill_v4_output), 今日 +11 变更, 较 #30 (+11), COLLAB_STATE 无 (三方通过 amc 根目录管理)\n\n## 项目概览\n\n- **项目名**：研发具有自指、工具调用能力的主动式元认知 AI OS\n- **技术栈**：Python/Django (MVC+Service) + AMD 890M/Ollama/Qwen2.5 + 知识蒸馏\n- **握手协议**：`COLLAB_STATE.json`（active_meta_cognition/ 根目录）\n\n## 三会话协作\n\n| 会话 | 职责 |\n|------|------|\n| `2513bc85` | 代码实现（基础算法层） |\n| `fw 8ii` | Service落地+蒸馏推进 |\n| `2026-05-20-task-5` | 架构设计+团队能力提升 |\n\n## 腾讯文档\n\n- 架构手册: LfmqltpNrXeZ / 对话记录: LpoXmiLedEBK\n- mcporter Token: `49cb25c424e946198ae67bde80b17f9b`（⚠️ 已于 ~06-20 过期，需续期）\n- 写入规范：`doc.insert_markdown` + `base64_markdown`，Node.js spawnSync\n\n## 铁律\n\n1. GBK 预防：中文文件读写用 Node.js `fs('utf8')`，禁 PowerShell\n2. 每轮持久化：完成后追加 YYYY-MM-DD.md + 实质性对话追加到文档\n3. 文件互斥：同一文件同一时间只允许一个会话写入\n\n## 已完成（截至 2026-05-31）\n\n**基础算法层**：元认知四阶段+RLHF v2+自指映射+三层防御+信息熵+feedback_bridge+蒸馏v3\n**架构层**：P0/P1评估+§18-§21设计+B3拆分（7 Service）\n**ModelRouterService**：Phase 1-5（21文件，108/108）\n**B3 v2 MVC+Service**：7 Service+4 新 Service，231/231 全量回归\n**蒸馏 v4**：Phase 1-3完成，v4+EWC（KL -49.2% vs v3），v4 noEWC 基线完成\n**P1 依赖注入**：ServiceContainer + MetaCognitionService改造，31测试/218回归\n**H1 错误隔离**：8 API try/except + _safe_call，35测试/333回归\n**记忆层**：MemoryService+ConflictService+VersionService+KnowledgeExtraction，142/142回归\n**§21 自主决策引擎**：Phase 1-4 全部完成\n**§22 事件总线**：设计完成（design_022_event_bus.md），Phase 0 实现（infra/event_bus.py）待启动\n\n## 待推进\n\n- **近期**：§22 Phase 0 实现（infra/event_bus.py）\n- **中期**：v5 NAS超参搜索 / §22 Phase 5（全面事件驱动）\n- **远期**：v6 群体记忆共享 / 自主记忆管理 / AI OS化\n\n## 蒸馏训练配置\n\n- v3：`C:\\Users\\1\\LLM\\Distilled\\distill_train_v3.py`，KL -19.7%\n- v4：`distill_train_v4.py`，TEMP=2.0, ALPHA=0.7, LR=1e-4\n  - 教师logits：`distill_v4_logits/`（22个.pt，~3.1GB）\n  - 输出：`distill_v4_output/`（model.safetensors ~3GB fp16 + ewc_checkpoints/）\n  - v4+EWC结果：6 epochs，Loss 6.34→1.55，KL 7.10→1.83（-49.2%）\n  - v4 noEWC结果：6 epochs，KL 7.10→3.48，Phase 3 avg KL=3.33\n\n## 关键文件索引\n\n- 设计：`design_021_*.md` / `design_022_*.md` / `tech_roadmap_research_archive.md`\n- 蒸馏：`distill_train_v4.py` / `distill_v4_output/` / `launch_v4_*.py`\n- 同步：`sync_auto_*.js` / `sync_rounds_*.py` / `check_new_rounds.js`\n- 巡检：`_patrol_*.js` (最新 #31) / `verify_sync.py`\n\n## 早期工作 (05-12 归档)\n\n- **五步迭代多角色调研**：三重压缩闭环策略（知识蒸馏→AWQ量化→GGUF通用化），9位权威专家5轮迭代\n- 核心洞见：暗知识守恒定理、量化感知蒸馏(QAD)、数据排他协议优先于技术壁垒\n- 生成3张可视化图表（架构图/研究架构图/财务模型）+ 可信度证据升级\n\n## 早期工作 (05-18 归档, 2026-06-17)\n\n- Phase 1-4 基础架构全部完成（主动工具调用/盲点监测/多代理/自指+RLHF）\n- LLM 集成：Ollama + qwen2.5:3b（适配器、集成测试全部通过）\n- 编码修复：24 文件移除 emoji + GBK 清理（remove_all_emojis.py, clean_non_gbk_chars.py）\n- 正则修复：detector.py re.split 语法错误\n- 项目总结：PROJECT_SUMMARY.md 已生成\n\n## 早期工作 (05-19 归档, 2026-06-18)\n\n- 双会话协作确立：2513bc85(AI系统代码) + 5219416c(架构设计/团队提升)\n- Django架构三阶段评分：MVC+Service(72分) / 模块化+Repository(85分) / DDD微服务(78分)\n- CI架构守护三规则：View禁DB / Service禁import View / 文件禁超300行\n- Code Review P0/P1清单 + 快速判断流程（View/Service/Repository/Model）\n- 腾讯文档架构手册创建：DTGZtcWx0cE5yWGVa\n\n## ~~⚠️ 待清理孤儿文件~~ ✅ 已清理 (2026-06-09)\n\n4 个孤儿文件已删除：`pii_call.ps1` / `cd CUsers1...txt` / `本文档基于` / `nul`\n\n## ⚠️ **旧日记归档待处理** (2026-06-26)\n\n8 篇日记 >=30 天待归档 (2026-05-20 ~ 2026-05-27):\n- fw8ii: 2026-05-20.md ~ 2026-05-27.md (8篇)\n- task5: 2026-05-20.md ~ 2026-05-27.md (8篇)\n- amc: 2026-05-22.md ~ 2026-05-27.md (6篇)\n\n待下一次巡检会话执行归档（归档内容摘要 => MEMORY.md「早期工作」节 => 物理删除）\n",
+      "todayPath": "C:\\Users\\1\\Desktop\\fw 8ii\\.workbuddy\\memory\\2026-06-29.md",
+      "todayContent": null
+    },
+    "fileList": [
+      "settings.local.json",
+      "memory.md",
+      "memory.md",
+      "run_save_v7.js",
+      "save_conv.js",
+      "save_round.js",
+      "save_round6.js",
+      "memory.md",
+      "2026-05-22.md",
+      "2026-05-23.md",
+      "2026-05-24.md",
+      "2026-05-20.md",
+      "2026-05-21.md",
+      "2026-05-22.md",
+      "2026-05-23.md",
+      "2026-05-24.md",
+      "2026-05-25.md",
+      "2026-05-26.md",
+      "2026-05-27.md",
+      "2026-05-28.md",
+      "2026-05-29.md",
+      "2026-05-30.md",
+      "2026-05-31.md",
+      "2026-06-01.md",
+      "2026-06-02.md",
+      "2026-06-03.md",
+      "2026-06-04.md",
+      "2026-06-05.md",
+      "2026-06-09.md",
+      "2026-06-10.md",
+      "2026-06-11.md",
+      "2026-06-12.md",
+      "2026-06-15.md",
+      "2026-06-16.md",
+      "2026-06-17.md",
+      "2026-06-18.md",
+      "2026-06-23.md",
+      "2026-06-26.md",
+      "2026-05-20.md",
+      "MEMORY.md",
+      "_patrol_28.js",
+      "_patrol_28_detail.js",
+      "_patrol_28_summary.json",
+      "_patrol_28_summary.txt",
+      "_patrol_29.js",
+      "五步迭代深度调研报告_三重压缩闭环_20260512.md",
+      "AI模型压缩方案商业分析_增强版_20260501.md",
+      "append_round13.js",
+      "append_round34.js",
+      "append_round35.js",
+      "architecture_manual_browser.md",
+      "architecture_manual_browser.png",
+      "architecture_manual_raw.mdx",
+      "architecture_manual_readable.md",
+      "architecture_manual_v2.md",
+      "architecture_manual_v2_screenshot.png",
+      "architecture_manual_v3.md",
+      "architecture_manual_v3_screenshot.png",
+      "call_mcporter.js",
+      "call_mcporter2.js",
+      "call_mcporter3.js",
+      "check_doc_round.js",
+      "check_new_rounds.js",
+      "check_progress.py",
+      "create_doc.js",
+      "create_doc2.js",
+      "create_slide.js",
+      "create_slide2.js",
+      "create_smartcanvas.js",
+      "create_smartcanvas2.js",
+      "create_smartcanvas3.js",
+      "create_smartcanvas4.js",
+      "create_smartcanvas5.js",
+      "create_smartcanvas6.js",
+      "design_021_autonomous_decision_engine.md",
+      "design_022_memory_layer_future.md",
+      "distill_train_full.py",
+      "distill_train_v4.py",
+      "entropy_filter_result.json",
+      "distill_v4.1_phase2.log",
+      "distill_v4.1_phase2_err.log",
+      "distill_v4_ewc.log",
+      "distill_v4_ewc_rerun.log",
+      "distill_v4_ewc_rerun_err.log",
+      "distill_v4_ewc_v3.log",
+      "distill_v4_ewc_v3_err.log",
+      "teacher_probs_0.pt",
+      "teacher_probs_1.pt",
+      "teacher_probs_10.pt",
+      "teacher_probs_11.pt",
+      "teacher_probs_12.pt",
+      "teacher_probs_13.pt",
+      "teacher_probs_14.pt",
+      "teacher_probs_15.pt",
+      "teacher_probs_16.pt",
+      "teacher_probs_17.pt",
+      "teacher_probs_18.pt",
+      "teacher_probs_19.pt",
+      "teacher_probs_2.pt",
+      "teacher_probs_20.pt",
+      "teacher_probs_21.pt",
+      "teacher_probs_3.pt",
+      "teacher_probs_4.pt",
+      "teacher_probs_5.pt",
+      "teacher_probs_6.pt",
+      "teacher_probs_7.pt",
+      "teacher_probs_8.pt",
+      "teacher_probs_9.pt",
+      "distill_v4_noeewc.log",
+      "distill_v4_noeewc_err.log",
+      "distill_v4_noewc.log",
+      "chat_template.jinja",
+      "config.json",
+      "entropy_filter_result.json",
+      "ewc_fisher.pt",
+      "ewc_optimal_params.pt",
+      "ewc_summary.json",
+      "generation_config.json",
+      "model.safetensors",
+      "tokenizer.json",
+      "tokenizer_config.json",
+      "training_stats.json",
+      "v3_vs_v4_comparison.json",
+      "distill_v4_phase1.log",
+      "distill_v4_phase1_err.log",
+      "distill_v4_phase2.log",
+      "distill_v4_phase2_err.log",
+      "doc_content_auto.txt",
+      "doc_content_latest.md",
+      "doc_full_text.md",
+      "export_manual.js",
+      "export_manual2.js",
+      "get_doc_content.js",
+      "get_pos.js",
+      "ima知识库使用指南.docx",
+      "insert_doc.js",
+      "launch_v4.1.py",
+      "launch_v4_ewc_rerun.py",
+      "launch_v4_ewc_v3.py",
+      "launch_v4_noeewc.py",
+      "launch_v4_phase1.py",
+      "launch_v4_phase2.py",
+      "list_mcporter.js",
+      "list_tools.js",
+      "network_diag.py",
+      "parse_doc_content.js",
+      "patrol_check_state.js",
+      "patrol_conversations.js",
+      "pii_args.json",
+      "pii_args_b64.txt",
+      "pii_args_escaped.json",
+      "pii_call.js",
+      "pii_content.mdx",
+      "pii_mdx.txt",
+      "pii_smartcanvas_args.json",
+      "PII架构对比分析_20260521.md",
+      "poll_slide.js",
+      "poll_slide2.js",
+      "prepare_smartcanvas.js",
+      "read_doc.js",
+      "read_doc2.js",
+      "read_pages.js",
+      "read_sc.js",
+      "read_smartcanvas.js",
+      "read_smartcanvas2.js",
+      "read_tencent_doc_browser.js",
+      "bt_params.json",
+      "comparison_cmp_20260527_130235_0.json",
+      "comparison_cmp_20260527_130235_1.json",
+      "feedback_fb_20260527_130235_0.json",
+      "feedback_fb_20260527_130235_1.json",
+      "policy_state.json",
+      "policy_update_1.json",
+      "sync_append_32_33.js",
+      "sync_auto_append.js",
+      "sync_auto_get_content.js",
+      "sync_get_doc.js",
+      "sync_get_pos.js",
+      "sync_parse_tail.js",
+      "sync_rounds_34_38_41_42_43.py",
+      "sync_rounds_v2.py",
+      "tech_roadmap_research_archive.md",
+      "verify_doc.js",
+      "verify_sync.py",
+      "_launch_wrapper.py",
+      "_patrol_13.js",
+      "_patrol_15.js",
+      "_patrol_17.js",
+      "_patrol_18.js",
+      "_patrol_18_write.js",
+      "_patrol_21.js",
+      "_patrol_21_summary.json",
+      "_patrol_24.js",
+      "_patrol_24_update.js",
+      "_patrol_27.js",
+      "_patrol_27_summary.json",
+      "_patrol_27_update.js",
+      "_patrol_30.js",
+      "_patrol_30_update.js",
+      "_patrol_31.js",
+      "_patrol_31_summary.json",
+      "_patrol_31_update.js",
+      "_patrol_32.js",
+      "_patrol_analysis.js",
+      "_patrol_conv_check.js",
+      "_patrol_conv_check_v2.js",
+      "_patrol_task5.js",
+      "_sync_encode.js",
+      "_temp_insert.js",
+      "【问问ima】生成测验.txt",
+      "三重压缩闭环策略：技术核心与商业计划（增强版）.txt",
+      "推荐模型列表 针对 AMD 890M   20GB 环境.txt",
+      "知识蒸馏优化方案.pptx",
+      "配置 torch-directml，跑蒸馏训练.txt"
+    ]
+  }
+}

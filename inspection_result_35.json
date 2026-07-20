@@ -1,0 +1,31 @@
+{
+  "patrol_num": 35,
+  "date": "2026-07-07",
+  "time": "2026-07-07 08:56",
+  "projects": [
+    {
+      "name": "task-5",
+      "file_count": 71,
+      "prev_count": 70,
+      "delta": 1,
+      "diary_count": 19,
+      "today_diary": true
+    },
+    {
+      "name": "amc",
+      "file_count": 176,
+      "prev_count": 379,
+      "delta": -203,
+      "diary_count": 19,
+      "today_diary": true
+    },
+    {
+      "name": "fw8ii",
+      "file_count": 135,
+      "prev_count": 134,
+      "delta": 1,
+      "diary_count": 22,
+      "today_diary": true
+    }
+  ]
+}

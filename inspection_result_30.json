@@ -1,0 +1,2046 @@
+{
+  "2026-05-20-task-5": {
+    "totalFiles": 62,
+    "byExt": {
+      ".md": 17,
+      ".png": 2,
+      ".js": 37,
+      ".json": 4,
+      ".txt": 2
+    },
+    "byMtime": {
+      "2026-05-28": 4,
+      "2026-05-21": 15,
+      "2026-05-22": 11,
+      "2026-05-23": 4,
+      "2026-06-09": 2,
+      "2026-05-24": 4,
+      "2026-05-25": 2,
+      "2026-05-29": 2,
+      "2026-05-30": 3,
+      "2026-06-15": 4,
+      "2026-06-16": 3,
+      "2026-05-27": 1,
+      "2026-05-20": 2,
+      "2026-06-11": 1,
+      "2026-06-12": 1,
+      "2026-06-17": 2,
+      "2026-06-18": 1
+    },
+    "todayFiles": [
+      {
+        "path": "_patrol_30.js",
+        "size": 5242
+      }
+    ],
+    "recentFiles": [
+      {
+        "path": "inspection_result_28.json",
+        "mtime": "2026-06-16"
+      },
+      {
+        "path": "inspect_conversations.js",
+        "mtime": "2026-06-16"
+      },
+      {
+        "path": "_patrol_28.js",
+        "mtime": "2026-06-16"
+      },
+      {
+        "path": "_patrol_29.js",
+        "mtime": "2026-06-17"
+      },
+      {
+        "path": "_patrol_29_update.js",
+        "mtime": "2026-06-17"
+      },
+      {
+        "path": "_patrol_30.js",
+        "mtime": "2026-06-18"
+      }
+    ],
+    "patrolScripts": [
+      "_patrol_23.js",
+      "_patrol_26.js",
+      "_patrol_27.js",
+      "_patrol_28.js",
+      "_patrol_29.js",
+      "_patrol_29_update.js",
+      "_patrol_30.js",
+      "_patrol_update.js"
+    ],
+    "memFiles": [
+      "2026-05-20.md",
+      "2026-05-21.md",
+      "2026-05-22.md",
+      "2026-05-23.md",
+      "2026-05-24.md",
+      "2026-05-25.md",
+      "2026-05-26.md",
+      "2026-05-27.md",
+      "2026-05-28.md",
+      "2026-05-29.md",
+      "2026-05-30.md",
+      "2026-05-31.md",
+      "2026-06-02.md",
+      "2026-06-03.md",
+      "2026-06-04.md",
+      "2026-06-05.md",
+      "2026-06-07.md",
+      "2026-06-09.md",
+      "2026-06-10.md",
+      "2026-06-11.md",
+      "2026-06-12.md",
+      "2026-06-15.md",
+      "2026-06-16.md",
+      "2026-06-17.md",
+      "MEMORY.md"
+    ],
+    "oldLogs": [],
+    "collabInfo": "N/A",
+    "allFiles": [
+      {
+        "path": "AI热点_2026-05-29.md",
+        "size": 18578,
+        "mtime": "2026-05-28"
+      },
+      {
+        "path": "api-docs-index.png",
+        "size": 65811,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "append_log.js",
+        "size": 685,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "append_round_23.js",
+        "size": 3928,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "append_round_24.js",
+        "size": 2612,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "append_round_25.js",
+        "size": 3304,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "apps/core/services/B3_V2_ARCHITECTURE_HEALTH_ASSESSMENT.md",
+        "size": 15114,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "apps/core/services/B3_V2_ARCHITECTURE_OVERVIEW.md",
+        "size": 26711,
+        "mtime": "2026-06-09"
+      },
+      {
+        "path": "apps/core/services/B3_V2_ARCHITECTURE_REASONING_DEEP_DIVE.md",
+        "size": 53736,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "apps/core/services/B3_V2_CROSS_SERVICE_DESIGN.md",
+        "size": 45172,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "apps/core/services/B3_V2_FALSIFIABLE_CLAIMS.md",
+        "size": 33445,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "apps/core/services/DATA_QUALITY_SERVICE_DESIGN.md",
+        "size": 40023,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "apps/core/services/DISTILLATION_SERVICE_DESIGN.md",
+        "size": 64270,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "apps/core/services/FEEDBACK_SERVICE_DESIGN.md",
+        "size": 61936,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "apps/core/services/MODEL_ROUTER_SERVICE_DESIGN.md",
+        "size": 33518,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "apps/core/services/POLICY_SYNC_SERVICE_DESIGN.md",
+        "size": 44274,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "auto_save_conv.js",
+        "size": 1969,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "codebuddy-api-docs.png",
+        "size": 90185,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "CodeBuddy_API文档_结构化知识库.md",
+        "size": 15646,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "COLLAB_STATE.json",
+        "size": 23964,
+        "mtime": "2026-06-09"
+      },
+      {
+        "path": "create_diaries.js",
+        "size": 4241,
+        "mtime": "2026-05-25"
+      },
+      {
+        "path": "inspection_report_2026-05-29.md",
+        "size": 4357,
+        "mtime": "2026-05-29"
+      },
+      {
+        "path": "inspection_report_2026-05-30.md",
+        "size": 2628,
+        "mtime": "2026-05-30"
+      },
+      {
+        "path": "inspection_report_2026-06-15.md",
+        "size": 3796,
+        "mtime": "2026-06-15"
+      },
+      {
+        "path": "inspection_result.json",
+        "size": 31244,
+        "mtime": "2026-05-30"
+      },
+      {
+        "path": "inspection_result_2026-06-15.json",
+        "size": 4277,
+        "mtime": "2026-06-15"
+      },
+      {
+        "path": "inspection_result_28.json",
+        "size": 2120,
+        "mtime": "2026-06-16"
+      },
+      {
+        "path": "inspect_all.js",
+        "size": 7463,
+        "mtime": "2026-05-30"
+      },
+      {
+        "path": "inspect_conv.js",
+        "size": 4722,
+        "mtime": "2026-05-28"
+      },
+      {
+        "path": "inspect_conversations.js",
+        "size": 4700,
+        "mtime": "2026-06-16"
+      },
+      {
+        "path": "inspect_full.js",
+        "size": 4657,
+        "mtime": "2026-05-25"
+      },
+      {
+        "path": "inspect_fw8ii.js",
+        "size": 12641,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "list_conv.js",
+        "size": 1995,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "MODEL_ROUTER_SERVICE_HANDOFF.md",
+        "size": 5175,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "save_conv.js",
+        "size": 2690,
+        "mtime": "2026-05-20"
+      },
+      {
+        "path": "save_conv_v2.js",
+        "size": 3839,
+        "mtime": "2026-05-20"
+      },
+      {
+        "path": "save_round_10.js",
+        "size": 2455,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "save_round_11.js",
+        "size": 2908,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "save_round_12.js",
+        "size": 4445,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "save_round_13.js",
+        "size": 4060,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "save_round_14.js",
+        "size": 2742,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "save_round_15.js",
+        "size": 2219,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "save_round_16.js",
+        "size": 3009,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "save_round_17.js",
+        "size": 2614,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "save_round_24.js",
+        "size": 1897,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "save_round_7.js",
+        "size": 1907,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "save_round_8.js",
+        "size": 1431,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "save_round_9.js",
+        "size": 2005,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "save_round_today.js",
+        "size": 1047,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "subchunk_0_0.txt",
+        "size": 120,
+        "mtime": "2026-05-28"
+      },
+      {
+        "path": "subchunk_0_1.txt",
+        "size": 1309,
+        "mtime": "2026-05-28"
+      },
+      {
+        "path": "update_memory.js",
+        "size": 1169,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "write_report.js",
+        "size": 4772,
+        "mtime": "2026-05-29"
+      },
+      {
+        "path": "_patrol_23.js",
+        "size": 4859,
+        "mtime": "2026-06-11"
+      },
+      {
+        "path": "_patrol_26.js",
+        "size": 8560,
+        "mtime": "2026-06-12"
+      },
+      {
+        "path": "_patrol_27.js",
+        "size": 6699,
+        "mtime": "2026-06-15"
+      },
+      {
+        "path": "_patrol_28.js",
+        "size": 4435,
+        "mtime": "2026-06-16"
+      },
+      {
+        "path": "_patrol_29.js",
+        "size": 5036,
+        "mtime": "2026-06-17"
+      },
+      {
+        "path": "_patrol_29_update.js",
+        "size": 8456,
+        "mtime": "2026-06-17"
+      },
+      {
+        "path": "_patrol_30.js",
+        "size": 5242,
+        "mtime": "2026-06-18"
+      },
+      {
+        "path": "_patrol_update.js",
+        "size": 9278,
+        "mtime": "2026-06-15"
+      },
+      {
+        "path": "腾讯文档教程_结构化整理.md",
+        "size": 13549,
+        "mtime": "2026-05-21"
+      }
+    ]
+  },
+  "active_meta_cognition": {
+    "totalFiles": 169,
+    "byExt": {
+      ".py": 141,
+      ".md": 14,
+      ".json": 7,
+      ".js": 5,
+      ".txt": 1,
+      ".png": 1
+    },
+    "byMtime": {
+      "2026-05-17": 37,
+      "2026-05-24": 13,
+      "2026-05-27": 39,
+      "2026-05-22": 38,
+      "2026-05-26": 3,
+      "2026-05-23": 31,
+      "2026-06-09": 1,
+      "2026-05-28": 1,
+      "2026-05-20": 2,
+      "2026-06-15": 1,
+      "2026-06-16": 1,
+      "2026-06-17": 2
+    },
+    "todayFiles": [],
+    "recentFiles": [
+      {
+        "path": "_patrol_28_update.js",
+        "mtime": "2026-06-16"
+      },
+      {
+        "path": "_patrol_29.js",
+        "mtime": "2026-06-17"
+      },
+      {
+        "path": "_patrol_walk.js",
+        "mtime": "2026-06-17"
+      }
+    ],
+    "patrolScripts": [
+      "_patrol_27.js",
+      "_patrol_28_update.js",
+      "_patrol_29.js",
+      "_patrol_walk.js"
+    ],
+    "memFiles": [
+      "2026-05-22.md",
+      "2026-05-23.md",
+      "2026-05-24.md",
+      "2026-05-25.md",
+      "2026-05-26.md",
+      "2026-05-27.md",
+      "2026-05-28.md",
+      "2026-05-29.md",
+      "2026-05-30.md",
+      "2026-05-31.md",
+      "2026-06-02.md",
+      "2026-06-03.md",
+      "2026-06-04.md",
+      "2026-06-05.md",
+      "2026-06-09.md",
+      "2026-06-10.md",
+      "2026-06-11.md",
+      "2026-06-12.md",
+      "2026-06-15.md",
+      "2026-06-16.md",
+      "2026-06-17.md",
+      "MEMORY.md"
+    ],
+    "oldLogs": [],
+    "collabInfo": "N/A",
+    "allFiles": [
+      {
+        "path": "active_tools/tool_caller.py",
+        "size": 13714,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "active_tools/tool_decision.py",
+        "size": 12420,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "active_tools/tool_registry.py",
+        "size": 13582,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "active_tools/__init__.py",
+        "size": 972,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "agents/base_agent.py",
+        "size": 3496,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "agents/challenger.py",
+        "size": 4277,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "agents/checker.py",
+        "size": 4012,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "agents/executor.py",
+        "size": 7924,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "agents/orchestrator.py",
+        "size": 9258,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "agents/__init__.py",
+        "size": 418,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "append_round5_v4.py",
+        "size": 2951,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "apps/core/domain/entities/events.py",
+        "size": 7704,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/domain/entities/__init__.py",
+        "size": 0,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/domain/__init__.py",
+        "size": 0,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/infra/event_bus.py",
+        "size": 8998,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/infra/__init__.py",
+        "size": 0,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/meta_cognition_service.py",
+        "size": 19971,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/services/autonomous_engine/action_loop.py",
+        "size": 7595,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/services/autonomous_engine/audit_log.py",
+        "size": 7168,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/services/autonomous_engine/entities.py",
+        "size": 4167,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/services/autonomous_engine/idle_detector.py",
+        "size": 2776,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/services/autonomous_engine/plan_tree.py",
+        "size": 10849,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/services/autonomous_engine/safety_layer.py",
+        "size": 11880,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/services/autonomous_engine/__init__.py",
+        "size": 1505,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/services/B3_REANALYSIS_DISTILLATION_FIRST.md",
+        "size": 36382,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "apps/core/services/B3_SERVICE_SPLIT_DESIGN.md",
+        "size": 20513,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "apps/core/services/data_quality_service.py",
+        "size": 26271,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/services/distillation_service.py",
+        "size": 14891,
+        "mtime": "2026-05-26"
+      },
+      {
+        "path": "apps/core/services/feedback_service.py",
+        "size": 30985,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/services/knowledge_extraction_service.py",
+        "size": 13870,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/services/memory_conflict_service.py",
+        "size": 21237,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/services/memory_service.py",
+        "size": 14195,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/services/memory_version_service.py",
+        "size": 17781,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/services/MODEL_ROUTER_SERVICE_DESIGN.md",
+        "size": 54337,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "apps/core/services/monitor_service.py",
+        "size": 6158,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "apps/core/services/multi_agent_service.py",
+        "size": 2098,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "apps/core/services/overview.md",
+        "size": 2013,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "apps/core/services/policy_sync_service.py",
+        "size": 24542,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/services/process_service.py",
+        "size": 4013,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "apps/core/services/state_manager.py",
+        "size": 5415,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "apps/core/services/tool_call_service.py",
+        "size": 3493,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "apps/core/services/__init__.py",
+        "size": 2176,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/service_container.py",
+        "size": 14937,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "apps/core/__init__.py",
+        "size": 102,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "apps/model_router/admin.py",
+        "size": 1160,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "apps/model_router/apps.py",
+        "size": 465,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "apps/model_router/bootstrap.py",
+        "size": 3248,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "apps/model_router/models.py",
+        "size": 3901,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "apps/model_router/serializers.py",
+        "size": 1847,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "apps/model_router/urls.py",
+        "size": 536,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "apps/model_router/views.py",
+        "size": 6539,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "apps/model_router/__init__.py",
+        "size": 164,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "apps/__init__.py",
+        "size": 0,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "ARCHITECTURE_HANDOFF.md",
+        "size": 177042,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "B1_HANDOFF_SUMMARY.md",
+        "size": 7782,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "blind_spot/assumption_checker.py",
+        "size": 5488,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "blind_spot/consistency_checker.py",
+        "size": 11595,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "blind_spot/detector.py",
+        "size": 14155,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "blind_spot/__init__.py",
+        "size": 417,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "clean_non_gbk_chars.py",
+        "size": 1242,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "COLLAB_STATE.json",
+        "size": 18921,
+        "mtime": "2026-06-09"
+      },
+      {
+        "path": "components/degradation_engine.py",
+        "size": 6932,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "components/intent_classifier.py",
+        "size": 9602,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "components/model_lifecycle.py",
+        "size": 12236,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "components/resource_allocator.py",
+        "size": 3827,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "components/route_reflector.py",
+        "size": 7462,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "components/__init__.py",
+        "size": 952,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "config.py",
+        "size": 2886,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "design_022_event_bus.md",
+        "size": 26771,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "distillation/bad_cases_export.json",
+        "size": 214,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "distillation/entropy_filter.py",
+        "size": 16387,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "distillation/feedback_bridge.py",
+        "size": 12629,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "distillation/test_entropy_filter.py",
+        "size": 7526,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "distillation/__init__.py",
+        "size": 1120,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "docs/knowledge/B3_V2_DEEP_READING.md",
+        "size": 4068,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "docs/knowledge/模型能力搬运方法谱系与第一性原理.md",
+        "size": 4488,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "domain/entities/agent_task.py",
+        "size": 3687,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "domain/entities/alert_level.py",
+        "size": 1114,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "domain/entities/degradation_plan.py",
+        "size": 2840,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "domain/entities/feedback.py",
+        "size": 4918,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "domain/entities/model_instance.py",
+        "size": 3671,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "domain/entities/model_state.py",
+        "size": 1952,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "domain/entities/model_type.py",
+        "size": 1386,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "domain/entities/monitor_result.py",
+        "size": 1626,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "domain/entities/policy_state.py",
+        "size": 6790,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "domain/entities/policy_sync_result.py",
+        "size": 2410,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "domain/entities/process_result.py",
+        "size": 6622,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "domain/entities/route_request.py",
+        "size": 2051,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "domain/entities/route_result.py",
+        "size": 2952,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "domain/entities/route_stats.py",
+        "size": 4229,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "domain/entities/task_intent.py",
+        "size": 2356,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "domain/entities/task_type.py",
+        "size": 873,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "domain/entities/tool_call_result.py",
+        "size": 855,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "domain/entities/vram_water_level.py",
+        "size": 2416,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "domain/entities/__init__.py",
+        "size": 2089,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "domain/__init__.py",
+        "size": 204,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "drift/anchor.py",
+        "size": 5486,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "drift/memory.json",
+        "size": 2576,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "drift/tracker.py",
+        "size": 13576,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "drift/__init__.py",
+        "size": 315,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "fix_bullet_point.py",
+        "size": 334,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "fix_rlhf_duplicate.py",
+        "size": 1028,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "fix_rlhf_init.py",
+        "size": 974,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "fix_textiowrapper.py",
+        "size": 2377,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "GUARDRAILS.md",
+        "size": 1277,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "infra/priority_queue.py",
+        "size": 5638,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "infra/vram_monitor.py",
+        "size": 3855,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "infra/vram_monitor_dml.py",
+        "size": 7884,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "infra/__init__.py",
+        "size": 508,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "inspect_conversations.js",
+        "size": 4816,
+        "mtime": "2026-05-28"
+      },
+      {
+        "path": "integrity_report.json",
+        "size": 3377,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "layer12_health_report.json",
+        "size": 4080,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "llm/ollama_adapter.py",
+        "size": 10808,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "llm/__init__.py",
+        "size": 462,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "main.py",
+        "size": 21004,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "model_router_service.py",
+        "size": 10350,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "MODEL_ROUTER_SERVICE_HANDOFF.md",
+        "size": 5175,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "output.txt",
+        "size": 3988,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "overview.md",
+        "size": 1841,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "persistence_fingerprints.json",
+        "size": 1901,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "PROJECT_SUMMARY.md",
+        "size": 8330,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "remove_all_emojis.py",
+        "size": 1240,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "rlhf/trainer.py",
+        "size": 21203,
+        "mtime": "2026-05-20"
+      },
+      {
+        "path": "rlhf/trainer_v2.py",
+        "size": 64364,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "rlhf/__init__.py",
+        "size": 1090,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "self_reference/integrity_checker.py",
+        "size": 47559,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "self_reference/monitor.py",
+        "size": 11512,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "self_reference/persistence_guard.py",
+        "size": 32525,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "self_reference/__init__.py",
+        "size": 1135,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "self_reference_verification_result.json",
+        "size": 5340,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "task5_handoff_record.md",
+        "size": 20023,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "task5_handoff_record_screenshot.png",
+        "size": 121619,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "tests/test_autonomous_engine.py",
+        "size": 52690,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "tests/test_data_quality_service.py",
+        "size": 21355,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "tests/test_distillation_service.py",
+        "size": 13303,
+        "mtime": "2026-05-26"
+      },
+      {
+        "path": "tests/test_error_isolation.py",
+        "size": 19856,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "tests/test_event_bus.py",
+        "size": 12167,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "tests/test_event_bus_phase1.py",
+        "size": 15473,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "tests/test_event_bus_phase2_3.py",
+        "size": 11471,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "tests/test_feedback_service.py",
+        "size": 19269,
+        "mtime": "2026-05-26"
+      },
+      {
+        "path": "tests/test_knowledge_extraction_service.py",
+        "size": 10069,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "tests/test_memory_conflict_service.py",
+        "size": 16339,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "tests/test_memory_service.py",
+        "size": 12421,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "tests/test_memory_version_service.py",
+        "size": 12588,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "tests/test_policy_sync_service.py",
+        "size": 17535,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "tests/test_services.py",
+        "size": 23481,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "tests/test_service_container.py",
+        "size": 21043,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "test_entities.py",
+        "size": 2805,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "test_full_integration.py",
+        "size": 1776,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "test_integration_quick.py",
+        "size": 6138,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "test_llm_integration.py",
+        "size": 6870,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "test_llm_ollama.py",
+        "size": 748,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "test_llm_simple.py",
+        "size": 469,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "test_phase1_entities.py",
+        "size": 11359,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "test_phase2_infra.py",
+        "size": 18066,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "test_phase3_components.py",
+        "size": 20241,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "test_phase4_main_service.py",
+        "size": 11328,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "test_phase5_integration.py",
+        "size": 18631,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "test_rlhf_integration.py",
+        "size": 8049,
+        "mtime": "2026-05-20"
+      },
+      {
+        "path": "test_rlhf_only.py",
+        "size": 2598,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "test_rlhf_update.py",
+        "size": 1020,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "test_rlhf_v2.py",
+        "size": 16450,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "test_simple.py",
+        "size": 1267,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "verify_all_phases.py",
+        "size": 7474,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "verify_self_reference.py",
+        "size": 30435,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "_patrol_27.js",
+        "size": 4913,
+        "mtime": "2026-06-15"
+      },
+      {
+        "path": "_patrol_28_update.js",
+        "size": 5818,
+        "mtime": "2026-06-16"
+      },
+      {
+        "path": "_patrol_29.js",
+        "size": 5036,
+        "mtime": "2026-06-17"
+      },
+      {
+        "path": "_patrol_walk.js",
+        "size": 6957,
+        "mtime": "2026-06-17"
+      }
+    ]
+  },
+  "fw 8ii": {
+    "totalFiles": 122,
+    "byExt": {
+      ".md": 11,
+      ".js": 63,
+      ".png": 3,
+      ".mdx": 2,
+      ".py": 14,
+      ".json": 6,
+      ".log": 14,
+      ".txt": 7,
+      ".docx": 1,
+      ".pptx": 1
+    },
+    "byMtime": {
+      "2026-05-01": 6,
+      "2026-05-22": 25,
+      "2026-05-23": 12,
+      "2026-05-21": 27,
+      "2026-05-17": 2,
+      "2026-05-27": 11,
+      "2026-05-29": 7,
+      "2026-05-28": 4,
+      "2026-05-31": 3,
+      "2026-05-26": 4,
+      "2026-05-30": 3,
+      "2026-05-24": 5,
+      "2026-06-03": 1,
+      "2026-06-05": 2,
+      "2026-06-10": 2,
+      "2026-06-12": 1,
+      "2026-06-11": 1,
+      "2026-06-15": 3,
+      "2026-06-18": 1,
+      "2026-05-25": 1,
+      "2026-05-12": 1
+    },
+    "todayFiles": [
+      {
+        "path": "_patrol_30.js",
+        "size": 5852
+      }
+    ],
+    "recentFiles": [
+      {
+        "path": "_patrol_30.js",
+        "mtime": "2026-06-18"
+      }
+    ],
+    "patrolScripts": [
+      "patrol_check_state.js",
+      "patrol_conversations.js",
+      "_patrol_13.js",
+      "_patrol_15.js",
+      "_patrol_17.js",
+      "_patrol_18.js",
+      "_patrol_18_write.js",
+      "_patrol_21.js",
+      "_patrol_21_summary.json",
+      "_patrol_24.js",
+      "_patrol_24_update.js",
+      "_patrol_27.js",
+      "_patrol_27_summary.json",
+      "_patrol_27_update.js",
+      "_patrol_30.js",
+      "_patrol_analysis.js",
+      "_patrol_conv_check.js",
+      "_patrol_conv_check_v2.js",
+      "_patrol_task5.js"
+    ],
+    "memFiles": [
+      "2026-05-19.md",
+      "2026-05-20.md",
+      "2026-05-21.md",
+      "2026-05-22.md",
+      "2026-05-23.md",
+      "2026-05-24.md",
+      "2026-05-25.md",
+      "2026-05-26.md",
+      "2026-05-27.md",
+      "2026-05-28.md",
+      "2026-05-29.md",
+      "2026-05-30.md",
+      "2026-05-31.md",
+      "2026-06-01.md",
+      "2026-06-02.md",
+      "2026-06-03.md",
+      "2026-06-04.md",
+      "2026-06-05.md",
+      "2026-06-09.md",
+      "2026-06-10.md",
+      "2026-06-11.md",
+      "2026-06-12.md",
+      "2026-06-15.md",
+      "2026-06-16.md",
+      "2026-06-17.md",
+      "MEMORY.md"
+    ],
+    "oldLogs": [],
+    "collabInfo": "N/A",
+    "allFiles": [
+      {
+        "path": "AI模型压缩方案商业分析_增强版_20260501.md",
+        "size": 52194,
+        "mtime": "2026-05-01"
+      },
+      {
+        "path": "append_round13.js",
+        "size": 3649,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "append_round34.js",
+        "size": 2353,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "append_round35.js",
+        "size": 2449,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "architecture_manual_browser.md",
+        "size": 20466,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "architecture_manual_browser.png",
+        "size": 121619,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "architecture_manual_raw.mdx",
+        "size": 5031,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "architecture_manual_readable.md",
+        "size": 2150,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "architecture_manual_v2.md",
+        "size": 24717,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "architecture_manual_v2_screenshot.png",
+        "size": 121619,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "architecture_manual_v3.md",
+        "size": 20077,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "architecture_manual_v3_screenshot.png",
+        "size": 121619,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "call_mcporter.js",
+        "size": 549,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "call_mcporter2.js",
+        "size": 482,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "call_mcporter3.js",
+        "size": 513,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "check_doc_round.js",
+        "size": 916,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "check_new_rounds.js",
+        "size": 776,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "check_progress.py",
+        "size": 2857,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "create_doc.js",
+        "size": 2176,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "create_doc2.js",
+        "size": 1452,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "create_slide.js",
+        "size": 1228,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "create_slide2.js",
+        "size": 2001,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "create_smartcanvas.js",
+        "size": 8962,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "create_smartcanvas2.js",
+        "size": 1697,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "create_smartcanvas3.js",
+        "size": 1378,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "create_smartcanvas4.js",
+        "size": 1440,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "create_smartcanvas5.js",
+        "size": 1270,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "create_smartcanvas6.js",
+        "size": 1645,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "design_021_autonomous_decision_engine.md",
+        "size": 19933,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "design_022_memory_layer_future.md",
+        "size": 7090,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "distill_train_full.py",
+        "size": 14674,
+        "mtime": "2026-05-17"
+      },
+      {
+        "path": "distill_train_v4.py",
+        "size": 63678,
+        "mtime": "2026-05-29"
+      },
+      {
+        "path": "distill_v4.1_output/entropy_filter_result.json",
+        "size": 3140,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "distill_v4.1_phase2.log",
+        "size": 2949,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "distill_v4.1_phase2_err.log",
+        "size": 1274,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "distill_v4_ewc.log",
+        "size": 5662,
+        "mtime": "2026-05-28"
+      },
+      {
+        "path": "distill_v4_ewc_rerun.log",
+        "size": 1575,
+        "mtime": "2026-05-29"
+      },
+      {
+        "path": "distill_v4_ewc_rerun_err.log",
+        "size": 1084,
+        "mtime": "2026-05-28"
+      },
+      {
+        "path": "distill_v4_ewc_v3.log",
+        "size": 1321,
+        "mtime": "2026-05-29"
+      },
+      {
+        "path": "distill_v4_ewc_v3_err.log",
+        "size": 1084,
+        "mtime": "2026-05-29"
+      },
+      {
+        "path": "distill_v4_noeewc.log",
+        "size": 9712,
+        "mtime": "2026-05-31"
+      },
+      {
+        "path": "distill_v4_noeewc_err.log",
+        "size": 1375,
+        "mtime": "2026-05-31"
+      },
+      {
+        "path": "distill_v4_noewc.log",
+        "size": 7494,
+        "mtime": "2026-05-28"
+      },
+      {
+        "path": "distill_v4_phase1.log",
+        "size": 2808,
+        "mtime": "2026-05-26"
+      },
+      {
+        "path": "distill_v4_phase1_err.log",
+        "size": 2344,
+        "mtime": "2026-05-26"
+      },
+      {
+        "path": "distill_v4_phase2.log",
+        "size": 4740,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "distill_v4_phase2_err.log",
+        "size": 1360,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "doc_content_auto.txt",
+        "size": 42691,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "doc_content_latest.md",
+        "size": 41607,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "doc_full_text.md",
+        "size": 31154,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "export_manual.js",
+        "size": 3133,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "export_manual2.js",
+        "size": 3585,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "get_doc_content.js",
+        "size": 1079,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "get_pos.js",
+        "size": 1432,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "ima知识库使用指南.docx",
+        "size": 5815913,
+        "mtime": "2026-05-01"
+      },
+      {
+        "path": "insert_doc.js",
+        "size": 675,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "launch_v4.1.py",
+        "size": 1452,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "launch_v4_ewc_rerun.py",
+        "size": 1483,
+        "mtime": "2026-05-28"
+      },
+      {
+        "path": "launch_v4_ewc_v3.py",
+        "size": 1448,
+        "mtime": "2026-05-29"
+      },
+      {
+        "path": "launch_v4_noeewc.py",
+        "size": 1919,
+        "mtime": "2026-05-29"
+      },
+      {
+        "path": "launch_v4_phase1.py",
+        "size": 588,
+        "mtime": "2026-05-26"
+      },
+      {
+        "path": "launch_v4_phase2.py",
+        "size": 1243,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "list_mcporter.js",
+        "size": 363,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "list_tools.js",
+        "size": 1006,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "network_diag.py",
+        "size": 429,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "parse_doc_content.js",
+        "size": 1469,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "patrol_check_state.js",
+        "size": 1725,
+        "mtime": "2026-05-30"
+      },
+      {
+        "path": "patrol_conversations.js",
+        "size": 3860,
+        "mtime": "2026-05-30"
+      },
+      {
+        "path": "pii_args.json",
+        "size": 3929,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "pii_args_b64.txt",
+        "size": 5420,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "pii_args_escaped.json",
+        "size": 3919,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "pii_call.js",
+        "size": 374,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "pii_content.mdx",
+        "size": 3892,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "pii_mdx.txt",
+        "size": 8224,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "pii_smartcanvas_args.json",
+        "size": 4063,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "PII架构对比分析_20260521.md",
+        "size": 3833,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "poll_slide.js",
+        "size": 1366,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "poll_slide2.js",
+        "size": 1829,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "prepare_smartcanvas.js",
+        "size": 1931,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "read_doc.js",
+        "size": 1167,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "read_doc2.js",
+        "size": 1020,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "read_pages.js",
+        "size": 459,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "read_sc.js",
+        "size": 718,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "read_smartcanvas.js",
+        "size": 471,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "read_smartcanvas2.js",
+        "size": 687,
+        "mtime": "2026-05-21"
+      },
+      {
+        "path": "read_tencent_doc_browser.js",
+        "size": 3183,
+        "mtime": "2026-05-22"
+      },
+      {
+        "path": "sync_append_32_33.js",
+        "size": 3202,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "sync_auto_append.js",
+        "size": 4592,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "sync_auto_get_content.js",
+        "size": 760,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "sync_get_doc.js",
+        "size": 466,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "sync_get_pos.js",
+        "size": 1165,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "sync_parse_tail.js",
+        "size": 853,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "sync_rounds_34_38_41_42_43.py",
+        "size": 9173,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "sync_rounds_v2.py",
+        "size": 7659,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "tech_roadmap_research_archive.md",
+        "size": 11818,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "verify_doc.js",
+        "size": 446,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "verify_sync.py",
+        "size": 1436,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "_launch_wrapper.py",
+        "size": 363,
+        "mtime": "2026-05-29"
+      },
+      {
+        "path": "_patrol_13.js",
+        "size": 3693,
+        "mtime": "2026-05-31"
+      },
+      {
+        "path": "_patrol_15.js",
+        "size": 4994,
+        "mtime": "2026-06-03"
+      },
+      {
+        "path": "_patrol_17.js",
+        "size": 5197,
+        "mtime": "2026-05-26"
+      },
+      {
+        "path": "_patrol_18.js",
+        "size": 3210,
+        "mtime": "2026-06-05"
+      },
+      {
+        "path": "_patrol_18_write.js",
+        "size": 4474,
+        "mtime": "2026-06-05"
+      },
+      {
+        "path": "_patrol_21.js",
+        "size": 6896,
+        "mtime": "2026-06-10"
+      },
+      {
+        "path": "_patrol_21_summary.json",
+        "size": 8481,
+        "mtime": "2026-06-10"
+      },
+      {
+        "path": "_patrol_24.js",
+        "size": 4250,
+        "mtime": "2026-06-12"
+      },
+      {
+        "path": "_patrol_24_update.js",
+        "size": 5325,
+        "mtime": "2026-06-11"
+      },
+      {
+        "path": "_patrol_27.js",
+        "size": 4700,
+        "mtime": "2026-06-15"
+      },
+      {
+        "path": "_patrol_27_summary.json",
+        "size": 3864,
+        "mtime": "2026-06-15"
+      },
+      {
+        "path": "_patrol_27_update.js",
+        "size": 4551,
+        "mtime": "2026-06-15"
+      },
+      {
+        "path": "_patrol_30.js",
+        "size": 5852,
+        "mtime": "2026-06-18"
+      },
+      {
+        "path": "_patrol_analysis.js",
+        "size": 4978,
+        "mtime": "2026-05-23"
+      },
+      {
+        "path": "_patrol_conv_check.js",
+        "size": 6515,
+        "mtime": "2026-05-27"
+      },
+      {
+        "path": "_patrol_conv_check_v2.js",
+        "size": 4589,
+        "mtime": "2026-05-30"
+      },
+      {
+        "path": "_patrol_task5.js",
+        "size": 6473,
+        "mtime": "2026-05-25"
+      },
+      {
+        "path": "_sync_encode.js",
+        "size": 5372,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "_temp_insert.js",
+        "size": 936,
+        "mtime": "2026-05-24"
+      },
+      {
+        "path": "【问问ima】生成测验.txt",
+        "size": 84,
+        "mtime": "2026-05-01"
+      },
+      {
+        "path": "三重压缩闭环策略：技术核心与商业计划（增强版）.txt",
+        "size": 33768,
+        "mtime": "2026-05-01"
+      },
+      {
+        "path": "推荐模型列表 针对 AMD 890M   20GB 环境.txt",
+        "size": 1854,
+        "mtime": "2026-05-01"
+      },
+      {
+        "path": "知识蒸馏优化方案.pptx",
+        "size": 44137,
+        "mtime": "2026-05-12"
+      },
+      {
+        "path": "配置 torch-directml，跑蒸馏训练.txt",
+        "size": 11826,
+        "mtime": "2026-05-01"
+      }
+    ]
+  }
+}
