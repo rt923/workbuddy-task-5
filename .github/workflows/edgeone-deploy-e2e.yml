@@ -40,9 +40,10 @@ jobs:
       - name: Deploy to EdgeOne Makers (preview)
         env:
           EDGEONE_API_TOKEN: ${{ secrets.EDGEONE_API_TOKEN }}
+          EDGEONE_PAGES_API_REGION: china
         run: |
           echo "=== 部署 Preview 到 EdgeOne Makers (项目: my-app) ==="
-          npx -y edgeone makers deploy ./dist -n my-app -t "$EDGEONE_API_TOKEN" -e preview
+          npx -y edgeone makers deploy ./dist -n my-app -t "$EDGEONE_API_TOKEN" -e preview -a china
 
       - name: Deployment summary
         if: always()
