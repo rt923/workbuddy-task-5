@@ -1,0 +1,49 @@
+name: EdgeOne Deploy E2E
+
+# 精简端到端验证线：push 触发 → 部署 dist/ 到 EdgeOne Makers preview
+# 完整供应链流水线（ci-cd.yml）待仓库具备 Node 脚手架后再启用
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - '.github/workflows/**'
+      - 'dist/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: edgeone-e2e-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  deploy-preview:
+    name: Deploy preview to EdgeOne Makers
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Ensure dist exists
+        run: |
+          mkdir -p dist
+          [ -f dist/index.html ] || printf '<!doctype html><meta charset="utf-8"><title>my-app</title><h1>my-app placeholder</h1>' > dist/index.html
+
+      - name: Deploy to EdgeOne Makers (preview)
+        env:
+          EDGEONE_API_TOKEN: ${{ secrets.EDGEONE_API_TOKEN }}
+        run: |
+          echo "=== 部署 Preview 到 EdgeOne Makers (项目: my-app) ==="
+          npx -y edgeone makers deploy ./dist -n my-app -t "$EDGEONE_API_TOKEN" -e preview
+
+      - name: Deployment summary
+        if: always()
+        run: echo "部署步骤退出码已记录；预览地址含临时 eo_token 鉴权参数，需从部署输出获取完整链接"
